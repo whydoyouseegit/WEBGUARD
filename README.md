@@ -15,7 +15,7 @@
     <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL">
     <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-8b7cf6?style=flat-square" alt="MIT"></a>
   </p>
-  <img src="docs/screenshots/01-home.png" width="100%" alt="Главная страница WEBGUARD">
+  <img src="docs/screenshots/current-home.webp" width="100%" alt="Главная страница WEBGUARD">
 </div>
 
 ---
@@ -37,37 +37,19 @@
 
 ## Интерфейс
 
-<table>
-  <tr>
-    <td width="50%"><img src="docs/screenshots/02-scan.png" alt="Настройка анализа"><br><strong>01 — Настройка анализа</strong></td>
-    <td width="50%"><img src="docs/screenshots/03-report.png" alt="Отчёт"><br><strong>02 — Рейтинг и отчёт</strong></td>
-  </tr>
-  <tr>
-    <td><img src="docs/screenshots/04-rule.png" alt="Результаты правил"><br><strong>03 — Детализация проверок</strong></td>
-    <td><img src="docs/screenshots/06-compare.png" alt="Сравнение отчётов"><br><strong>04 — Сравнение результатов</strong></td>
-  </tr>
-  <tr>
-    <td><img src="docs/screenshots/05-history.png" alt="История проверок"><br><strong>05 — История</strong></td>
-    <td><img src="docs/screenshots/13-visitor.png" alt="Проверка ссылки"><br><strong>06 — Режим посетителя</strong></td>
-  </tr>
-  <tr>
-    <td><img src="docs/screenshots/07-knowledge.png" alt="База знаний"><br><strong>07 — База знаний</strong></td>
-    <td><img src="docs/screenshots/08-methodology.png" alt="Методология"><br><strong>08 — Методология</strong></td>
-  </tr>
-</table>
+Актуальная главная страница показана выше. Остальные разделы можно открыть непосредственно в действующем приложении:
 
-<details>
-<summary><strong>Мобильная версия и английский интерфейс</strong></summary>
-<br>
-<p align="center">
-  <img src="docs/screenshots/10-mobile.png" width="30%" alt="Мобильная главная">
-  <img src="docs/screenshots/11-mobile-report.png" width="30%" alt="Мобильный отчёт">
-  <img src="docs/screenshots/12-visitor-mobile.png" width="30%" alt="Мобильная проверка ссылки">
-</p>
-<img src="docs/screenshots/09-english.png" width="100%" alt="English interface">
-</details>
+| Раздел | Ссылка |
+| :--- | :--- |
+| Настройка анализа | [Открыть](https://webguard.daxynpao.com/scan) |
+| Отчёт и рекомендации | [Открыть демоотчёт](https://webguard.daxynpao.com/report/demo) |
+| Проверка ссылки | [Режим посетителя](https://webguard.daxynpao.com/scan?mode=visitor) |
+| История | [Открыть историю](https://webguard.daxynpao.com/history) |
+| Сравнение | [Открыть сравнение](https://webguard.daxynpao.com/compare) |
+| База знаний | [Открыть](https://webguard.daxynpao.com/knowledge) |
+| Методология | [Открыть](https://webguard.daxynpao.com/methodology) |
 
-Снимки из версии 1.0.0 хранятся в [docs/screenshots](docs/screenshots/). Для воспроизведения предусмотрен [скрипт Playwright](scripts/screenshots.mjs).
+Предыдущие снимки интерфейса сохранены в репозитории как исторические материалы; они не представляют текущий дизайн.
 
 ## Попробовать WEBGUARD
 
@@ -152,7 +134,7 @@ npm run start
 | Исследование | [Методология](docs/methodology.md) · [Эксперименты](docs/experiments.md) · [Источники](docs/sources.md) |
 | Безопасность | [Защита комплекса](docs/security.md) · [Ограничения](docs/limitations.md) |
 | Разработка | [Модель данных](docs/database.md) · [Развёртывание](docs/deployment.md) · [Тестирование](docs/testing.md) |
-| Демонстрация | [Тестовые сайты](test-sites/README.md) · [Снимки](docs/screenshots/) · [Экспорт](docs/samples/) |
+| Демонстрация | [Тестовые сайты](test-sites/README.md) · [Архив снимков](docs/screenshots/) · [Экспорт](docs/samples/) |
 
 ## Ограничения
 
