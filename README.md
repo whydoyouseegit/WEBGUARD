@@ -15,7 +15,7 @@
     <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL">
     <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-8b7cf6?style=flat-square" alt="MIT"></a>
   </p>
-  <img src="docs/screenshots/current-home.webp" width="100%" alt="Главная страница WEBGUARD">
+  <img src="docs/screenshots/live/01-home.webp" width="100%" alt="Главная страница WEBGUARD">
 </div>
 
 ---
@@ -37,19 +37,22 @@
 
 ## Интерфейс
 
-Актуальная главная страница показана выше. Остальные разделы можно открыть непосредственно в действующем приложении:
+Актуальные снимки действующего сайта, сделанные в Chromium с разрешением 1920×1080 и сохранённые в WebP. Главная страница показана выше.
+
+### Анализ сайта
+
+<a href="https://webguard.daxynpao.com/scan"><img src="docs/screenshots/live/02-scan.webp" width="100%" alt="Актуальная страница анализа WEBGUARD"></a>
+
+### Остальные разделы
 
 | Раздел | Ссылка |
 | :--- | :--- |
-| Настройка анализа | [Открыть](https://webguard.daxynpao.com/scan) |
 | Отчёт и рекомендации | [Открыть демоотчёт](https://webguard.daxynpao.com/report/demo) |
 | Проверка ссылки | [Режим посетителя](https://webguard.daxynpao.com/scan?mode=visitor) |
 | История | [Открыть историю](https://webguard.daxynpao.com/history) |
 | Сравнение | [Открыть сравнение](https://webguard.daxynpao.com/compare) |
 | База знаний | [Открыть](https://webguard.daxynpao.com/knowledge) |
 | Методология | [Открыть](https://webguard.daxynpao.com/methodology) |
-
-Предыдущие снимки интерфейса сохранены в репозитории как исторические материалы; они не представляют текущий дизайн.
 
 ## Попробовать WEBGUARD
 
