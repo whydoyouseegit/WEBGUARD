@@ -79,18 +79,11 @@
 
 ## 04 / Релиз
 
-### WEBGUARD 1.0.0
+**WEBGUARD v1.0**
 
-Первая версия проекта с двумя режимами проверки, системой оценки, отчётами, лабораторным стендом и научной документацией.
+Первая версия WEBGUARD: анализ конфигурации сайтов, проверка ссылок, отчёты и рекомендации.
 
-| Материалы | Ссылка |
-| :--- | :--- |
-| Примечания к версии | [Release notes 1.0.0](docs/releases/v1.0.0.md) |
-| Исходный код версии | [Скачать ZIP](https://github.com/whydoyouseegit/WEBGUARD/archive/204a426a19b597f18fe9c21b1dd0671179a48727.zip) |
-| Публикации GitHub | [Releases](https://github.com/whydoyouseegit/WEBGUARD/releases) |
-| Онлайн-версия | [webguard.daxynpao.com](https://webguard.daxynpao.com/) |
-
-> Версия 1.0.0 указана в package.json. Отдельная публикация GitHub Release пока отсутствует. ZIP содержит исходный код, а не готовый установщик.
+[Что нового](docs/releases/v1.0.0.md) · [Релизы](https://github.com/whydoyouseegit/WEBGUARD/releases) · [Установка](docs/deployment.md)
 
 ## 05 / Быстрый старт
 
