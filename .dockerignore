@@ -1,0 +1,8 @@
+node_modules
+.work
+.env*
+.next
+test-results
+docs
+.git
+.vercel

@@ -1,0 +1,9 @@
+.work
+.next
+node_modules
+drizzle
+config/demo.json
+docs/measurements.json
+test-results
+package-lock.json
+next-env.d.ts

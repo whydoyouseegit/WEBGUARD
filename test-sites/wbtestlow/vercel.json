@@ -1,0 +1,51 @@
+{
+  "framework": null,
+  "outputDirectory": "public",
+  "headers": [
+    {
+      "source": "/(.*)",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex, nofollow"
+        },
+        {
+          "key": "Set-Cookie",
+          "value": "__Host-session=demo; Domain=example.invalid; Path=archive; Max-Age=forever"
+        },
+        {
+          "key": "X-Powered-By",
+          "value": "WebguardRetro/0.8"
+        },
+        {
+          "key": "Access-Control-Allow-Origin",
+          "value": "https://example.invalid, https://archive.invalid"
+        },
+        {
+          "key": "X-Frame-Options",
+          "value": "ALLOW-FROM https://example.invalid"
+        },
+        {
+          "key": "Referrer-Policy",
+          "value": "legacy"
+        },
+        {
+          "key": "Permissions-Policy",
+          "value": "camera=legacy"
+        },
+        {
+          "key": "Cross-Origin-Opener-Policy",
+          "value": "off"
+        },
+        {
+          "key": "Cross-Origin-Resource-Policy",
+          "value": "off"
+        },
+        {
+          "key": "Cross-Origin-Embedder-Policy",
+          "value": "off"
+        }
+      ]
+    }
+  ]
+}

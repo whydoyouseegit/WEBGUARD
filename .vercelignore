@@ -1,0 +1,10 @@
+.work/
+.env*
+test-results/
+docs/
+test-sites/
+tests/
+playwright-report/
+*.log
+
+WEBGUARD-source.zip

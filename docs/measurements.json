@@ -1,0 +1,358 @@
+{
+  "reference": {
+    "minimal": [
+      "upgrade",
+      "csp",
+      "hsts",
+      "frame",
+      "mime",
+      "server",
+      "secure",
+      "sameSite",
+      "httpOnly",
+      "spf",
+      "dmarc",
+      "mixed",
+      "forms",
+      "metadata"
+    ],
+    "partial": [
+      "csp",
+      "hsts",
+      "httpOnly",
+      "server",
+      "spf",
+      "dmarc"
+    ],
+    "extended": []
+  },
+  "samples": [
+    {
+      "profile": "minimal",
+      "trial": 1,
+      "created": "2026-12-13T19:18:48.180Z",
+      "duration": 189,
+      "rating": {
+        "score": 39,
+        "raw": 39,
+        "grade": "D",
+        "coverage": 96,
+        "reliable": true,
+        "capped": false,
+        "categories": {
+          "ssl": 90,
+          "headers": 0,
+          "cookies": 17,
+          "dns": 33,
+          "content": 0,
+          "general": 65
+        },
+        "known": 24,
+        "total": 25,
+        "findings": 14,
+        "version": "1.0.0"
+      },
+      "actual": [
+        "upgrade",
+        "csp",
+        "hsts",
+        "frame",
+        "mime",
+        "server",
+        "secure",
+        "httpOnly",
+        "sameSite",
+        "spf",
+        "dmarc",
+        "mixed",
+        "forms",
+        "metadata"
+      ],
+      "fp": [],
+      "fn": []
+    },
+    {
+      "profile": "minimal",
+      "trial": 2,
+      "created": "2026-12-13T19:18:48.372Z",
+      "duration": 73,
+      "rating": {
+        "score": 39,
+        "raw": 39,
+        "grade": "D",
+        "coverage": 96,
+        "reliable": true,
+        "capped": false,
+        "categories": {
+          "ssl": 90,
+          "headers": 0,
+          "cookies": 17,
+          "dns": 33,
+          "content": 0,
+          "general": 65
+        },
+        "known": 24,
+        "total": 25,
+        "findings": 14,
+        "version": "1.0.0"
+      },
+      "actual": [
+        "upgrade",
+        "csp",
+        "hsts",
+        "frame",
+        "mime",
+        "server",
+        "secure",
+        "httpOnly",
+        "sameSite",
+        "spf",
+        "dmarc",
+        "mixed",
+        "forms",
+        "metadata"
+      ],
+      "fp": [],
+      "fn": []
+    },
+    {
+      "profile": "minimal",
+      "trial": 3,
+      "created": "2026-12-13T19:18:48.447Z",
+      "duration": 67,
+      "rating": {
+        "score": 39,
+        "raw": 39,
+        "grade": "D",
+        "coverage": 96,
+        "reliable": true,
+        "capped": false,
+        "categories": {
+          "ssl": 90,
+          "headers": 0,
+          "cookies": 17,
+          "dns": 33,
+          "content": 0,
+          "general": 65
+        },
+        "known": 24,
+        "total": 25,
+        "findings": 14,
+        "version": "1.0.0"
+      },
+      "actual": [
+        "upgrade",
+        "csp",
+        "hsts",
+        "frame",
+        "mime",
+        "server",
+        "secure",
+        "httpOnly",
+        "sameSite",
+        "spf",
+        "dmarc",
+        "mixed",
+        "forms",
+        "metadata"
+      ],
+      "fp": [],
+      "fn": []
+    },
+    {
+      "profile": "partial",
+      "trial": 1,
+      "created": "2026-12-13T19:18:48.515Z",
+      "duration": 65,
+      "rating": {
+        "score": 83,
+        "raw": 83,
+        "grade": "B",
+        "coverage": 96,
+        "reliable": true,
+        "capped": false,
+        "categories": {
+          "ssl": 100,
+          "headers": 68,
+          "cookies": 75,
+          "dns": 58,
+          "content": 100,
+          "general": 85
+        },
+        "known": 25,
+        "total": 26,
+        "findings": 6,
+        "version": "1.0.0"
+      },
+      "actual": [
+        "csp",
+        "hsts",
+        "server",
+        "httpOnly",
+        "spf",
+        "dmarc"
+      ],
+      "fp": [],
+      "fn": []
+    },
+    {
+      "profile": "partial",
+      "trial": 2,
+      "created": "2026-12-13T19:18:48.581Z",
+      "duration": 66,
+      "rating": {
+        "score": 83,
+        "raw": 83,
+        "grade": "B",
+        "coverage": 96,
+        "reliable": true,
+        "capped": false,
+        "categories": {
+          "ssl": 100,
+          "headers": 68,
+          "cookies": 75,
+          "dns": 58,
+          "content": 100,
+          "general": 85
+        },
+        "known": 25,
+        "total": 26,
+        "findings": 6,
+        "version": "1.0.0"
+      },
+      "actual": [
+        "csp",
+        "hsts",
+        "server",
+        "httpOnly",
+        "spf",
+        "dmarc"
+      ],
+      "fp": [],
+      "fn": []
+    },
+    {
+      "profile": "partial",
+      "trial": 3,
+      "created": "2026-12-13T19:18:48.648Z",
+      "duration": 69,
+      "rating": {
+        "score": 83,
+        "raw": 83,
+        "grade": "B",
+        "coverage": 96,
+        "reliable": true,
+        "capped": false,
+        "categories": {
+          "ssl": 100,
+          "headers": 68,
+          "cookies": 75,
+          "dns": 58,
+          "content": 100,
+          "general": 85
+        },
+        "known": 25,
+        "total": 26,
+        "findings": 6,
+        "version": "1.0.0"
+      },
+      "actual": [
+        "csp",
+        "hsts",
+        "server",
+        "httpOnly",
+        "spf",
+        "dmarc"
+      ],
+      "fp": [],
+      "fn": []
+    },
+    {
+      "profile": "extended",
+      "trial": 1,
+      "created": "2026-12-13T19:18:48.718Z",
+      "duration": 62,
+      "rating": {
+        "score": 100,
+        "raw": 100,
+        "grade": "A+",
+        "coverage": 96,
+        "reliable": true,
+        "capped": false,
+        "categories": {
+          "ssl": 100,
+          "headers": 100,
+          "cookies": 100,
+          "dns": 100,
+          "content": 100,
+          "general": 100
+        },
+        "known": 31,
+        "total": 32,
+        "findings": 0,
+        "version": "1.0.0"
+      },
+      "actual": [],
+      "fp": [],
+      "fn": []
+    },
+    {
+      "profile": "extended",
+      "trial": 2,
+      "created": "2026-12-13T19:18:48.781Z",
+      "duration": 65,
+      "rating": {
+        "score": 100,
+        "raw": 100,
+        "grade": "A+",
+        "coverage": 96,
+        "reliable": true,
+        "capped": false,
+        "categories": {
+          "ssl": 100,
+          "headers": 100,
+          "cookies": 100,
+          "dns": 100,
+          "content": 100,
+          "general": 100
+        },
+        "known": 31,
+        "total": 32,
+        "findings": 0,
+        "version": "1.0.0"
+      },
+      "actual": [],
+      "fp": [],
+      "fn": []
+    },
+    {
+      "profile": "extended",
+      "trial": 3,
+      "created": "2026-12-13T19:18:48.847Z",
+      "duration": 61,
+      "rating": {
+        "score": 100,
+        "raw": 100,
+        "grade": "A+",
+        "coverage": 96,
+        "reliable": true,
+        "capped": false,
+        "categories": {
+          "ssl": 100,
+          "headers": 100,
+          "cookies": 100,
+          "dns": 100,
+          "content": 100,
+          "general": 100
+        },
+        "known": 31,
+        "total": 32,
+        "findings": 0,
+        "version": "1.0.0"
+      },
+      "actual": [],
+      "fp": [],
+      "fn": []
+    }
+  ]
+}

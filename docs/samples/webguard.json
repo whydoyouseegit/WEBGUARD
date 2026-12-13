@@ -1,0 +1,1635 @@
+{
+  "domain": "lab.webguard.test",
+  "id": "65e0ada1-e1c7-4db0-aeae-b73e33656820",
+  "state": "completed",
+  "options": {
+    "mail": "auto",
+    "purpose": "public"
+  },
+  "profile": "partial",
+  "created": "2026-12-13T19:40:56.747Z",
+  "rating": {
+    "raw": 83,
+    "grade": "B",
+    "known": 25,
+    "score": 83,
+    "total": 26,
+    "capped": false,
+    "version": "1.0.0",
+    "coverage": 96,
+    "findings": 6,
+    "reliable": true,
+    "categories": {
+      "dns": 58,
+      "ssl": 100,
+      "content": 100,
+      "cookies": 75,
+      "general": 85,
+      "headers": 68
+    }
+  },
+  "duration": 80,
+  "cert": {
+    "to": "2027-12-13T19:40:56.000Z",
+    "from": "2026-12-13T19:40:56.000Z",
+    "cipher": "TLS_AES_256_GCM_SHA384",
+    "issuer": "lab.webguard.test",
+    "protocol": "TLSv1.3"
+  },
+  "records": {
+    "A": [],
+    "DS": [
+      "× 0"
+    ],
+    "MX": [
+      "10 mail.lab.webguard.test."
+    ],
+    "NS": [
+      "ns.lab.webguard.test."
+    ],
+    "CAA": [
+      "× 0"
+    ],
+    "TXT": [
+      "× 1"
+    ],
+    "AAAA": [],
+    "CNAME": [],
+    "DMARC": [
+      "× 1"
+    ],
+    "DNSKEY": [
+      "× 0"
+    ]
+  },
+  "technologies": [
+    {
+      "via": "Server",
+      "label": {
+        "en": "nginx",
+        "ru": "nginx"
+      },
+      "confidence": "medium"
+    }
+  ],
+  "checks": [
+    {
+      "id": "https",
+      "ms": 0.011,
+      "risk": "informational",
+      "title": {
+        "en": "HTTPS availability",
+        "ru": "Доступность HTTPS"
+      },
+      "value": {
+        "en": "HTTPS 200",
+        "ru": "HTTPS 200"
+      },
+      "advice": {
+        "en": "Check public HTTPS availability.",
+        "ru": "Проверьте доступность HTTPS извне."
+      },
+      "impact": {
+        "en": "Plaintext may expose traffic.",
+        "ru": "Открытый канал допускает чтение трафика."
+      },
+      "module": "ssl",
+      "source": "https://developer.mozilla.org/en-US/docs/Web/Security/Defenses/Transport_Layer_Security",
+      "status": "passed",
+      "weight": 5,
+      "category": "ssl",
+      "evidence": {
+        "en": "HTTPS 200",
+        "ru": "HTTPS 200"
+      },
+      "expected": {
+        "en": "HTTPS",
+        "ru": "HTTPS"
+      },
+      "description": {
+        "en": "Secure server response",
+        "ru": "Ответ по защищённому соединению"
+      }
+    },
+    {
+      "id": "valid",
+      "ms": 0.003,
+      "risk": "informational",
+      "title": {
+        "en": "Validity period",
+        "ru": "Срок действия"
+      },
+      "value": {
+        "en": "2026-12-13T19:40:56.000Z / 2027-12-13T19:40:56.000Z",
+        "ru": "2026-12-13T19:40:56.000Z / 2027-12-13T19:40:56.000Z"
+      },
+      "advice": {
+        "en": "Renew the certificate and check the clock.",
+        "ru": "Обновите сертификат и проверьте часы."
+      },
+      "impact": {
+        "en": "Browsers may reject the connection.",
+        "ru": "Браузер может отклонить соединение."
+      },
+      "module": "ssl",
+      "source": "https://www.rfc-editor.org/rfc/rfc5280",
+      "status": "passed",
+      "weight": 5,
+      "category": "ssl",
+      "evidence": {
+        "en": "2026-12-13T19:40:56.000Z / 2027-12-13T19:40:56.000Z",
+        "ru": "2026-12-13T19:40:56.000Z / 2027-12-13T19:40:56.000Z"
+      },
+      "expected": {
+        "en": "Current time within range",
+        "ru": "Текущая дата в пределах срока"
+      },
+      "description": {
+        "en": "Certificate dates",
+        "ru": "Период действия сертификата"
+      }
+    },
+    {
+      "id": "trust",
+      "ms": 0.002,
+      "risk": "informational",
+      "title": {
+        "en": "Chain of trust",
+        "ru": "Цепочка доверия"
+      },
+      "value": {
+        "en": "lab.webguard.test",
+        "ru": "lab.webguard.test"
+      },
+      "advice": {
+        "en": "Check intermediate certificates.",
+        "ru": "Проверьте промежуточные сертификаты."
+      },
+      "impact": {
+        "en": "Clients may refuse to connect.",
+        "ru": "Возможен отказ клиента от соединения."
+      },
+      "module": "ssl",
+      "source": "https://www.rfc-editor.org/rfc/rfc5280",
+      "status": "passed",
+      "weight": 4,
+      "category": "ssl",
+      "evidence": {
+        "en": "lab.webguard.test",
+        "ru": "lab.webguard.test"
+      },
+      "expected": {
+        "en": "Trusted chain",
+        "ru": "Доверенная цепочка"
+      },
+      "description": {
+        "en": "Node.js chain validation",
+        "ru": "Валидация цепочки в Node.js"
+      }
+    },
+    {
+      "id": "hostname",
+      "ms": 0.002,
+      "risk": "informational",
+      "title": {
+        "en": "Certificate name",
+        "ru": "Имя в сертификате"
+      },
+      "value": {
+        "en": "lab.webguard.test",
+        "ru": "lab.webguard.test"
+      },
+      "advice": {
+        "en": "Issue a certificate for this domain.",
+        "ru": "Выпустите сертификат для нужного домена."
+      },
+      "impact": {
+        "en": "Server identity may be unverified.",
+        "ru": "Подлинность сервера не подтверждена."
+      },
+      "module": "ssl",
+      "source": "https://www.rfc-editor.org/rfc/rfc9525",
+      "status": "passed",
+      "weight": 4,
+      "category": "ssl",
+      "evidence": {
+        "en": "lab.webguard.test",
+        "ru": "lab.webguard.test"
+      },
+      "expected": {
+        "en": "lab.webguard.test",
+        "ru": "lab.webguard.test"
+      },
+      "description": {
+        "en": "Hostname validation",
+        "ru": "Сверка с именем узла"
+      }
+    },
+    {
+      "id": "expiry",
+      "ms": 0.005,
+      "risk": "informational",
+      "title": {
+        "en": "Days remaining",
+        "ru": "Оставшиеся дни"
+      },
+      "value": {
+        "en": "364",
+        "ru": "364"
+      },
+      "advice": {
+        "en": "Check automatic renewal and alerts.",
+        "ru": "Проверьте автопродление и оповещения."
+      },
+      "impact": {
+        "en": "Renewal could be missed.",
+        "ru": "Есть риск пропустить продление."
+      },
+      "module": "ssl",
+      "source": "https://www.rfc-editor.org/rfc/rfc5280",
+      "status": "passed",
+      "weight": 3,
+      "category": "ssl",
+      "evidence": {
+        "en": "364",
+        "ru": "364"
+      },
+      "expected": {
+        "en": "≥ 30",
+        "ru": "≥ 30"
+      },
+      "description": {
+        "en": "Time to renew",
+        "ru": "Запас до продления"
+      }
+    },
+    {
+      "id": "versions",
+      "ms": 0.007,
+      "risk": "informational",
+      "title": {
+        "en": "TLS versions",
+        "ru": "Версии TLS"
+      },
+      "value": {
+        "en": "TLS 1.2 + / TLS 1.3 +",
+        "ru": "TLS 1.2 + / TLS 1.3 +"
+      },
+      "advice": {
+        "en": "Check TLS 1.3 support on clients.",
+        "ru": "Проверьте поддержку TLS 1.3 клиентами."
+      },
+      "impact": {
+        "en": "There may be compatibility limits.",
+        "ru": "Возможны ограничения совместимости."
+      },
+      "module": "ssl",
+      "source": "https://www.rfc-editor.org/rfc/rfc8446",
+      "status": "passed",
+      "weight": 3,
+      "category": "ssl",
+      "evidence": {
+        "en": "TLS_AES_256_GCM_SHA384",
+        "ru": "TLS_AES_256_GCM_SHA384"
+      },
+      "expected": {
+        "en": "TLS 1.3",
+        "ru": "TLS 1.3"
+      },
+      "description": {
+        "en": "Negotiation with Node.js",
+        "ru": "Согласование с клиентом Node.js"
+      }
+    },
+    {
+      "id": "upgrade",
+      "ms": 0.028,
+      "risk": "informational",
+      "title": {
+        "en": "HTTP upgrade",
+        "ru": "Переход с HTTP"
+      },
+      "value": {
+        "en": "Passed",
+        "ru": "Пройдена"
+      },
+      "advice": {
+        "en": "Redirect to HTTPS on the same host.",
+        "ru": "Настройте переход на HTTPS того же домена."
+      },
+      "impact": {
+        "en": "The initial request may remain insecure.",
+        "ru": "Первое соединение может остаться открытым."
+      },
+      "module": "ssl",
+      "source": "https://www.rfc-editor.org/rfc/rfc9110",
+      "status": "passed",
+      "weight": 3,
+      "category": "ssl",
+      "evidence": {
+        "en": "Passed",
+        "ru": "Пройдена"
+      },
+      "expected": {
+        "en": "HTTP → HTTPS",
+        "ru": "HTTP → HTTPS"
+      },
+      "description": {
+        "en": "Initial HTTP response",
+        "ru": "Первый ответ по HTTP"
+      }
+    },
+    {
+      "id": "redirect",
+      "ms": 0.003,
+      "risk": "informational",
+      "title": {
+        "en": "HTTPS redirects",
+        "ru": "Цепочка HTTPS"
+      },
+      "value": {
+        "en": "200",
+        "ru": "200"
+      },
+      "advice": {
+        "en": "Review Location and the canonical address.",
+        "ru": "Проверьте Location и канонический адрес."
+      },
+      "impact": {
+        "en": "Loops may prevent page loading.",
+        "ru": "Петля может помешать загрузке."
+      },
+      "module": "ssl",
+      "source": "https://www.rfc-editor.org/rfc/rfc9110",
+      "status": "passed",
+      "weight": 3,
+      "category": "ssl",
+      "evidence": {
+        "en": "200",
+        "ru": "200"
+      },
+      "expected": {
+        "en": "Up to four same-host redirects",
+        "ru": "До четырёх переходов на том же домене"
+      },
+      "description": {
+        "en": "Final response and redirects",
+        "ru": "Конечный ответ и переходы"
+      }
+    },
+    {
+      "id": "csp",
+      "ms": 0.118,
+      "risk": "medium",
+      "title": {
+        "en": "Content-Security-Policy",
+        "ru": "Content-Security-Policy"
+      },
+      "value": {
+        "en": "default-src",
+        "ru": "default-src"
+      },
+      "advice": {
+        "en": "Start with Report-Only, review sources and use nonces for inline scripts.",
+        "ru": "Начните с Report-Only, уточните источники и используйте nonce для встроенных скриптов."
+      },
+      "impact": {
+        "en": "Browsers may have fewer limits on unexpected scripts.",
+        "ru": "Без политики браузеру сложнее ограничить посторонние скрипты."
+      },
+      "module": "headers",
+      "source": "https://developer.mozilla.org/en-US/docs/Web/HTTP/Guides/CSP",
+      "status": "partial",
+      "weight": 5,
+      "category": "headers",
+      "evidence": {
+        "en": "1 script sources",
+        "ru": "Источников скриптов 1"
+      },
+      "expected": {
+        "en": "Restricted script-src or default-src",
+        "ru": "Ограниченный script-src или default-src"
+      },
+      "description": {
+        "en": "Parsing Content-Security-Policy",
+        "ru": "Разбор заголовка Content-Security-Policy"
+      }
+    },
+    {
+      "id": "hsts",
+      "ms": 0.046,
+      "risk": "medium",
+      "title": {
+        "en": "Strict-Transport-Security",
+        "ru": "Strict-Transport-Security"
+      },
+      "value": {
+        "en": "max-age=300",
+        "ru": "max-age=300"
+      },
+      "advice": {
+        "en": "Confirm HTTPS first and gradually increase max-age.",
+        "ru": "После проверки HTTPS постепенно увеличьте max-age."
+      },
+      "impact": {
+        "en": "The browser may make another HTTP request.",
+        "ru": "Браузер может снова отправить запрос по HTTP."
+      },
+      "module": "headers",
+      "source": "https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Headers/Strict-Transport-Security",
+      "status": "partial",
+      "weight": 4,
+      "category": "headers",
+      "evidence": {
+        "en": "max-age=300",
+        "ru": "max-age=300"
+      },
+      "expected": {
+        "en": "max-age ≥ 15552000",
+        "ru": "max-age ≥ 15552000"
+      },
+      "description": {
+        "en": "Parsing Strict-Transport-Security",
+        "ru": "Разбор заголовка Strict-Transport-Security"
+      }
+    },
+    {
+      "id": "frame",
+      "ms": 0.023,
+      "risk": "informational",
+      "title": {
+        "en": "X-Frame-Options",
+        "ru": "X-Frame-Options"
+      },
+      "value": {
+        "en": "DENY",
+        "ru": "DENY"
+      },
+      "advice": {
+        "en": "Restrict frame-ancestors to required integrations.",
+        "ru": "Ограничьте frame-ancestors с учётом интеграций."
+      },
+      "impact": {
+        "en": "Other pages may embed the interface.",
+        "ru": "Интерфейс может открываться внутри чужой страницы."
+      },
+      "module": "headers",
+      "source": "https://cheatsheetseries.owasp.org/cheatsheets/Clickjacking_Defense_Cheat_Sheet.html",
+      "status": "passed",
+      "weight": 3,
+      "category": "headers",
+      "evidence": {
+        "en": "DENY",
+        "ru": "DENY"
+      },
+      "expected": {
+        "en": "DENY / SAMEORIGIN / CSP frame-ancestors",
+        "ru": "DENY / SAMEORIGIN / CSP frame-ancestors"
+      },
+      "description": {
+        "en": "Parsing X-Frame-Options",
+        "ru": "Разбор заголовка X-Frame-Options"
+      }
+    },
+    {
+      "id": "mime",
+      "ms": 0.004,
+      "risk": "informational",
+      "title": {
+        "en": "X-Content-Type-Options",
+        "ru": "X-Content-Type-Options"
+      },
+      "value": {
+        "en": "nosniff",
+        "ru": "nosniff"
+      },
+      "advice": {
+        "en": "Review the page purpose and choose a supported policy.",
+        "ru": "Сверьте политику с назначением страницы и выберите поддерживаемое значение."
+      },
+      "impact": {
+        "en": "Content types may be misinterpreted.",
+        "ru": "Возможна неверная интерпретация типа данных."
+      },
+      "module": "headers",
+      "source": "https://cheatsheetseries.owasp.org/cheatsheets/HTTP_Headers_Cheat_Sheet.html",
+      "status": "passed",
+      "weight": 2,
+      "category": "headers",
+      "evidence": {
+        "en": "nosniff",
+        "ru": "nosniff"
+      },
+      "expected": {
+        "en": "nosniff",
+        "ru": "nosniff"
+      },
+      "description": {
+        "en": "Parsing X-Content-Type-Options",
+        "ru": "Разбор заголовка X-Content-Type-Options"
+      }
+    },
+    {
+      "id": "referrer",
+      "ms": 0.003,
+      "risk": "informational",
+      "title": {
+        "en": "Referrer-Policy",
+        "ru": "Referrer-Policy"
+      },
+      "value": {
+        "en": "Not observed",
+        "ru": "Не обнаружено"
+      },
+      "advice": {
+        "en": "Review the page purpose and choose a supported policy.",
+        "ru": "Сверьте политику с назначением страницы и выберите поддерживаемое значение."
+      },
+      "impact": {
+        "en": "Other sites may receive the page path.",
+        "ru": "Путь к странице может передаваться другим сайтам."
+      },
+      "module": "headers",
+      "source": "https://cheatsheetseries.owasp.org/cheatsheets/HTTP_Headers_Cheat_Sheet.html",
+      "status": "na",
+      "weight": 2,
+      "category": "headers",
+      "evidence": {
+        "en": "Not observed",
+        "ru": "Не обнаружено"
+      },
+      "expected": {
+        "en": "no-referrer / same-origin / strict-origin / strict-origin-when-cross-origin",
+        "ru": "no-referrer / same-origin / strict-origin / strict-origin-when-cross-origin"
+      },
+      "description": {
+        "en": "Parsing Referrer-Policy",
+        "ru": "Разбор заголовка Referrer-Policy"
+      }
+    },
+    {
+      "id": "permissions",
+      "ms": 0.004,
+      "risk": "informational",
+      "title": {
+        "en": "Permissions-Policy",
+        "ru": "Permissions-Policy"
+      },
+      "value": {
+        "en": "Not observed",
+        "ru": "Не обнаружено"
+      },
+      "advice": {
+        "en": "Restrict unused features such as camera=().",
+        "ru": "Ограничьте ненужные возможности, например camera=()."
+      },
+      "impact": {
+        "en": "Device APIs may be available too broadly.",
+        "ru": "Доступ к API устройства может быть шире необходимого."
+      },
+      "module": "headers",
+      "source": "https://cheatsheetseries.owasp.org/cheatsheets/HTTP_Headers_Cheat_Sheet.html",
+      "status": "na",
+      "weight": 1,
+      "category": "headers",
+      "evidence": {
+        "en": "Not observed",
+        "ru": "Не обнаружено"
+      },
+      "expected": {
+        "en": "Explicit API allowlists",
+        "ru": "Явные списки для API"
+      },
+      "description": {
+        "en": "Parsing Permissions-Policy",
+        "ru": "Разбор заголовка Permissions-Policy"
+      }
+    },
+    {
+      "id": "coop",
+      "ms": 0.003,
+      "risk": "informational",
+      "title": {
+        "en": "Cross-Origin-Opener-Policy",
+        "ru": "Cross-Origin-Opener-Policy"
+      },
+      "value": {
+        "en": "Not observed",
+        "ru": "Не обнаружено"
+      },
+      "advice": {
+        "en": "Review the page purpose and choose a supported policy.",
+        "ru": "Сверьте политику с назначением страницы и выберите поддерживаемое значение."
+      },
+      "impact": {
+        "en": "Window interactions may be broader than expected.",
+        "ru": "Взаимодействие окон может быть шире ожидаемого."
+      },
+      "module": "headers",
+      "source": "https://cheatsheetseries.owasp.org/cheatsheets/HTTP_Headers_Cheat_Sheet.html",
+      "status": "na",
+      "weight": 1,
+      "category": "headers",
+      "evidence": {
+        "en": "Not observed",
+        "ru": "Не обнаружено"
+      },
+      "expected": {
+        "en": "same-origin / same-origin-allow-popups / noopener-allow-popups",
+        "ru": "same-origin / same-origin-allow-popups / noopener-allow-popups"
+      },
+      "description": {
+        "en": "Parsing Cross-Origin-Opener-Policy",
+        "ru": "Разбор заголовка Cross-Origin-Opener-Policy"
+      }
+    },
+    {
+      "id": "corp",
+      "ms": 0.003,
+      "risk": "informational",
+      "title": {
+        "en": "Cross-Origin-Resource-Policy",
+        "ru": "Cross-Origin-Resource-Policy"
+      },
+      "value": {
+        "en": "Not observed",
+        "ru": "Не обнаружено"
+      },
+      "advice": {
+        "en": "Review the page purpose and choose a supported policy.",
+        "ru": "Сверьте политику с назначением страницы и выберите поддерживаемое значение."
+      },
+      "impact": {
+        "en": "Resources may be shared across origins.",
+        "ru": "Ресурс может быть доступен другим источникам."
+      },
+      "module": "headers",
+      "source": "https://cheatsheetseries.owasp.org/cheatsheets/HTTP_Headers_Cheat_Sheet.html",
+      "status": "na",
+      "weight": 1,
+      "category": "headers",
+      "evidence": {
+        "en": "Not observed",
+        "ru": "Не обнаружено"
+      },
+      "expected": {
+        "en": "same-origin / same-site / cross-origin",
+        "ru": "same-origin / same-site / cross-origin"
+      },
+      "description": {
+        "en": "Parsing Cross-Origin-Resource-Policy",
+        "ru": "Разбор заголовка Cross-Origin-Resource-Policy"
+      }
+    },
+    {
+      "id": "coep",
+      "ms": 0.002,
+      "risk": "informational",
+      "title": {
+        "en": "Cross-Origin-Embedder-Policy",
+        "ru": "Cross-Origin-Embedder-Policy"
+      },
+      "value": {
+        "en": "Not observed",
+        "ru": "Не обнаружено"
+      },
+      "advice": {
+        "en": "Review the page purpose and choose a supported policy.",
+        "ru": "Сверьте политику с назначением страницы и выберите поддерживаемое значение."
+      },
+      "impact": {
+        "en": "External resources may lack isolation.",
+        "ru": "Изоляция внешних ресурсов может отсутствовать."
+      },
+      "module": "headers",
+      "source": "https://cheatsheetseries.owasp.org/cheatsheets/HTTP_Headers_Cheat_Sheet.html",
+      "status": "na",
+      "weight": 1,
+      "category": "headers",
+      "evidence": {
+        "en": "Not observed",
+        "ru": "Не обнаружено"
+      },
+      "expected": {
+        "en": "require-corp / credentialless",
+        "ru": "require-corp / credentialless"
+      },
+      "description": {
+        "en": "Parsing Cross-Origin-Embedder-Policy",
+        "ru": "Разбор заголовка Cross-Origin-Embedder-Policy"
+      }
+    },
+    {
+      "id": "cors",
+      "ms": 0.003,
+      "risk": "informational",
+      "title": {
+        "en": "Access-Control-Allow-Origin",
+        "ru": "Access-Control-Allow-Origin"
+      },
+      "value": {
+        "en": "Not observed",
+        "ru": "Не обнаружено"
+      },
+      "advice": {
+        "en": "Check trusted origins. Public resources can allow *.",
+        "ru": "Проверьте доверенные источники. Публичные ресурсы могут допускать *."
+      },
+      "impact": {
+        "en": "Invalid rules affect browser access.",
+        "ru": "Неверные правила влияют на доступ из браузера."
+      },
+      "module": "headers",
+      "source": "https://cheatsheetseries.owasp.org/cheatsheets/HTTP_Headers_Cheat_Sheet.html",
+      "status": "na",
+      "weight": 2,
+      "category": "headers",
+      "evidence": {
+        "en": "Not observed",
+        "ru": "Не обнаружено"
+      },
+      "expected": {
+        "en": "Explicit origin for private data",
+        "ru": "Явный источник для приватных данных"
+      },
+      "description": {
+        "en": "Parsing Access-Control-Allow-Origin",
+        "ru": "Разбор заголовка Access-Control-Allow-Origin"
+      }
+    },
+    {
+      "id": "cache",
+      "ms": 0.009,
+      "risk": "informational",
+      "title": {
+        "en": "Cache-Control",
+        "ru": "Cache-Control"
+      },
+      "value": {
+        "en": "Not observed",
+        "ru": "Не обнаружено"
+      },
+      "advice": {
+        "en": "Use no-store for sensitive pages.",
+        "ru": "Для чувствительных страниц задайте no-store."
+      },
+      "impact": {
+        "en": "Caches may retain personal data.",
+        "ru": "Промежуточный кеш может сохранить личный ответ."
+      },
+      "module": "headers",
+      "source": "https://cheatsheetseries.owasp.org/cheatsheets/HTTP_Headers_Cheat_Sheet.html",
+      "status": "na",
+      "weight": 3,
+      "category": "headers",
+      "evidence": {
+        "en": "Not observed",
+        "ru": "Не обнаружено"
+      },
+      "expected": {
+        "en": "no-store for sensitive data",
+        "ru": "no-store для чувствительных данных"
+      },
+      "description": {
+        "en": "Parsing Cache-Control",
+        "ru": "Разбор заголовка Cache-Control"
+      }
+    },
+    {
+      "id": "secure",
+      "ms": 0.016,
+      "risk": "informational",
+      "title": {
+        "en": "Secure",
+        "ru": "Secure"
+      },
+      "value": {
+        "en": "0 of 1 affected",
+        "ru": "Затронуто 0 из 1"
+      },
+      "advice": {
+        "en": "Set Secure after enabling HTTPS.",
+        "ru": "Установите Secure после включения HTTPS."
+      },
+      "impact": {
+        "en": "The cookie may be sent over HTTP.",
+        "ru": "Cookie может передаваться через HTTP."
+      },
+      "module": "cookies",
+      "source": "https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Headers/Set-Cookie",
+      "status": "passed",
+      "weight": 4,
+      "category": "cookies",
+      "evidence": {
+        "en": "1 cookies in total",
+        "ru": "Всего cookies 1"
+      },
+      "expected": {
+        "en": "Secure",
+        "ru": "Secure"
+      },
+      "description": {
+        "en": "Set-Cookie attributes in final response",
+        "ru": "Атрибуты Set-Cookie в конечном ответе"
+      }
+    },
+    {
+      "id": "httpOnly",
+      "ms": 0.009,
+      "risk": "high",
+      "title": {
+        "en": "HttpOnly",
+        "ru": "HttpOnly"
+      },
+      "value": {
+        "en": "1 of 1 affected",
+        "ru": "Затронуто 1 из 1"
+      },
+      "advice": {
+        "en": "Protect server sessions. Review JavaScript access requirements.",
+        "ru": "Защитите серверную сессию. Проверьте, нужен ли доступ из JavaScript."
+      },
+      "impact": {
+        "en": "Page scripts may read session data.",
+        "ru": "Скрипты страницы могут читать сессию."
+      },
+      "module": "cookies",
+      "source": "https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Headers/Set-Cookie",
+      "status": "failed",
+      "weight": 3,
+      "category": "cookies",
+      "evidence": {
+        "en": "1 cookies in total",
+        "ru": "Всего cookies 1"
+      },
+      "expected": {
+        "en": "HttpOnly for session cookies",
+        "ru": "HttpOnly для сессии"
+      },
+      "description": {
+        "en": "Set-Cookie attributes in final response",
+        "ru": "Атрибуты Set-Cookie в конечном ответе"
+      }
+    },
+    {
+      "id": "sameSite",
+      "ms": 0.005,
+      "risk": "informational",
+      "title": {
+        "en": "SameSite",
+        "ru": "SameSite"
+      },
+      "value": {
+        "en": "0 of 1 affected",
+        "ru": "Затронуто 0 из 1"
+      },
+      "advice": {
+        "en": "Choose a policy compatible with external sign-in.",
+        "ru": "Выберите режим с учётом внешних входов."
+      },
+      "impact": {
+        "en": "Implicit defaults affect cross-site requests.",
+        "ru": "Неявный режим влияет на межсайтовые запросы."
+      },
+      "module": "cookies",
+      "source": "https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Headers/Set-Cookie",
+      "status": "passed",
+      "weight": 3,
+      "category": "cookies",
+      "evidence": {
+        "en": "1 cookies in total",
+        "ru": "Всего cookies 1"
+      },
+      "expected": {
+        "en": "Lax / Strict / None + Secure",
+        "ru": "Lax / Strict / None + Secure"
+      },
+      "description": {
+        "en": "Set-Cookie attributes in final response",
+        "ru": "Атрибуты Set-Cookie в конечном ответе"
+      }
+    },
+    {
+      "id": "domain",
+      "ms": 0.003,
+      "risk": "informational",
+      "title": {
+        "en": "Domain",
+        "ru": "Domain"
+      },
+      "value": {
+        "en": "0 of 1 affected",
+        "ru": "Затронуто 0 из 1"
+      },
+      "advice": {
+        "en": "Prefer a host-only cookie.",
+        "ru": "По возможности не задавайте Domain."
+      },
+      "impact": {
+        "en": "A browser may reject the cookie.",
+        "ru": "Браузер может отклонить cookie."
+      },
+      "module": "cookies",
+      "source": "https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Headers/Set-Cookie",
+      "status": "passed",
+      "weight": 1,
+      "category": "cookies",
+      "evidence": {
+        "en": "1 cookies in total",
+        "ru": "Всего cookies 1"
+      },
+      "expected": {
+        "en": "Matching domain scope",
+        "ru": "Область соответствует домену"
+      },
+      "description": {
+        "en": "Set-Cookie attributes in final response",
+        "ru": "Атрибуты Set-Cookie в конечном ответе"
+      }
+    },
+    {
+      "id": "path",
+      "ms": 0.005,
+      "risk": "informational",
+      "title": {
+        "en": "Path",
+        "ru": "Path"
+      },
+      "value": {
+        "en": "0 of 1 affected",
+        "ru": "Затронуто 0 из 1"
+      },
+      "advice": {
+        "en": "Start Path with a slash.",
+        "ru": "Начните Path с косой черты."
+      },
+      "impact": {
+        "en": "Path scope may be unexpected.",
+        "ru": "Область пути может отличаться от ожидаемой."
+      },
+      "module": "cookies",
+      "source": "https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Headers/Set-Cookie",
+      "status": "passed",
+      "weight": 1,
+      "category": "cookies",
+      "evidence": {
+        "en": "1 cookies in total",
+        "ru": "Всего cookies 1"
+      },
+      "expected": {
+        "en": "Absolute or default path",
+        "ru": "Абсолютный или по умолчанию"
+      },
+      "description": {
+        "en": "Set-Cookie attributes in final response",
+        "ru": "Атрибуты Set-Cookie в конечном ответе"
+      }
+    },
+    {
+      "id": "lifetime",
+      "ms": 0.003,
+      "risk": "informational",
+      "title": {
+        "en": "Max-Age / Expires",
+        "ru": "Max-Age / Expires"
+      },
+      "value": {
+        "en": "No applicable cookies",
+        "ru": "Подходящих cookies нет"
+      },
+      "advice": {
+        "en": "Check seconds and HTTP date format.",
+        "ru": "Проверьте число секунд и формат HTTP-даты."
+      },
+      "impact": {
+        "en": "The browser may ignore expiry.",
+        "ru": "Браузер может проигнорировать срок."
+      },
+      "module": "cookies",
+      "source": "https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Headers/Set-Cookie",
+      "status": "na",
+      "weight": 1,
+      "category": "cookies",
+      "evidence": {
+        "en": "No applicable cookies",
+        "ru": "Подходящих cookies нет"
+      },
+      "expected": {
+        "en": "Seconds or date",
+        "ru": "Число секунд или дата"
+      },
+      "description": {
+        "en": "Set-Cookie attributes in final response",
+        "ru": "Атрибуты Set-Cookie в конечном ответе"
+      }
+    },
+    {
+      "id": "prefix",
+      "ms": 0.005,
+      "risk": "informational",
+      "title": {
+        "en": "__Host- / __Secure-",
+        "ru": "__Host- / __Secure-"
+      },
+      "value": {
+        "en": "No applicable cookies",
+        "ru": "Подходящих cookies нет"
+      },
+      "advice": {
+        "en": "Both need Secure. For __Host- remove Domain and set Path=/.",
+        "ru": "Для обоих нужен Secure. Для __Host- уберите Domain и задайте Path=/."
+      },
+      "impact": {
+        "en": "Browsers may ignore the cookie.",
+        "ru": "Браузер может не принять cookie."
+      },
+      "module": "cookies",
+      "source": "https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Headers/Set-Cookie",
+      "status": "na",
+      "weight": 2,
+      "category": "cookies",
+      "evidence": {
+        "en": "No applicable cookies",
+        "ru": "Подходящих cookies нет"
+      },
+      "expected": {
+        "en": "Secure · __Host- → Path=/",
+        "ru": "Secure · __Host- → Path=/"
+      },
+      "description": {
+        "en": "Set-Cookie attributes in final response",
+        "ru": "Атрибуты Set-Cookie в конечном ответе"
+      }
+    },
+    {
+      "id": "caa",
+      "ms": 0.012,
+      "risk": "informational",
+      "title": {
+        "en": "CAA",
+        "ru": "CAA"
+      },
+      "value": {
+        "en": "0",
+        "ru": "0"
+      },
+      "advice": {
+        "en": "Review CAA on this name and its parents.",
+        "ru": "Проверьте политику CAA в зоне и у родителей."
+      },
+      "impact": {
+        "en": "Absent host records do not rule out inheritance.",
+        "ru": "Отсутствие записи на узле не исключает наследование."
+      },
+      "module": "dns",
+      "source": "https://www.rfc-editor.org/rfc/rfc8659",
+      "status": "na",
+      "weight": 1,
+      "category": "dns",
+      "evidence": {
+        "en": "0",
+        "ru": "0"
+      },
+      "expected": {
+        "en": "issue / issuewild",
+        "ru": "issue / issuewild"
+      },
+      "description": {
+        "en": "Issuer restrictions",
+        "ru": "Ограничение выдачи сертификатов"
+      }
+    },
+    {
+      "id": "dnssec",
+      "ms": 0.01,
+      "risk": "informational",
+      "title": {
+        "en": "DNSSEC",
+        "ru": "DNSSEC"
+      },
+      "value": {
+        "en": "Unknown",
+        "ru": "Нет данных"
+      },
+      "advice": {
+        "en": "Check the DS and zone keys with the registrar.",
+        "ru": "Сверьте DS и ключи зоны с регистратором."
+      },
+      "impact": {
+        "en": "Authenticity cannot be confirmed without validation.",
+        "ru": "Без валидации нельзя подтвердить подлинность DNS-ответа."
+      },
+      "module": "dns",
+      "source": "https://www.rfc-editor.org/rfc/rfc4035",
+      "status": "unknown",
+      "weight": 2,
+      "category": "dns",
+      "evidence": {
+        "en": "DS × 0 / DNSKEY × 0",
+        "ru": "DS × 0 / DNSKEY × 0"
+      },
+      "expected": {
+        "en": "AD = true",
+        "ru": "AD = true"
+      },
+      "description": {
+        "en": "Validating resolver AD flag on A or AAAA",
+        "ru": "Флаг AD валидирующего резолвера для A или AAAA"
+      }
+    },
+    {
+      "id": "mx",
+      "ms": 0.013,
+      "risk": "informational",
+      "title": {
+        "en": "MX",
+        "ru": "MX"
+      },
+      "value": {
+        "en": "1",
+        "ru": "1"
+      },
+      "advice": {
+        "en": "Review the intended use and MX records.",
+        "ru": "Уточните назначение домена и настройки MX."
+      },
+      "impact": {
+        "en": "Mail delivery may be affected.",
+        "ru": "Доставка писем может быть затруднена."
+      },
+      "module": "email",
+      "source": "https://www.rfc-editor.org/rfc/rfc7505",
+      "status": "passed",
+      "weight": 1,
+      "category": "dns",
+      "evidence": {
+        "en": "1",
+        "ru": "1"
+      },
+      "expected": {
+        "en": "MX when mail is used",
+        "ru": "MX при использовании почты"
+      },
+      "description": {
+        "en": "Mail exchange for this name",
+        "ru": "Обмен почтой для этого имени"
+      }
+    },
+    {
+      "id": "spf",
+      "ms": 0.123,
+      "risk": "medium",
+      "title": {
+        "en": "SPF",
+        "ru": "SPF"
+      },
+      "value": {
+        "en": "v=spf1 … ~all",
+        "ru": "v=spf1 … ~all"
+      },
+      "advice": {
+        "en": "List authorized senders in one SPF record.",
+        "ru": "Соберите разрешённых отправителей в одной записи SPF."
+      },
+      "impact": {
+        "en": "Unclear sender policy can facilitate spoofing.",
+        "ru": "Неопределённая политика отправки облегчает подмену."
+      },
+      "module": "email",
+      "source": "https://www.rfc-editor.org/rfc/rfc7208",
+      "status": "partial",
+      "weight": 2,
+      "category": "dns",
+      "evidence": {
+        "en": "v=spf1 … ~all",
+        "ru": "v=spf1 … ~all"
+      },
+      "expected": {
+        "en": "v=spf1 … -all",
+        "ru": "v=spf1 … -all"
+      },
+      "description": {
+        "en": "Single record and basic mechanism syntax",
+        "ru": "Одна запись и базовый синтаксис механизмов"
+      }
+    },
+    {
+      "id": "dmarc",
+      "ms": 0.048,
+      "risk": "medium",
+      "title": {
+        "en": "DMARC",
+        "ru": "DMARC"
+      },
+      "value": {
+        "en": "p=none",
+        "ru": "p=none"
+      },
+      "advice": {
+        "en": "Check SPF and DKIM alignment and policy inheritance before enforcement.",
+        "ru": "Проверьте выравнивание SPF и DKIM и наследование политики перед её усилением."
+      },
+      "impact": {
+        "en": "Monitoring alone does not request rejection.",
+        "ru": "Политика наблюдения не запрашивает отклонение писем."
+      },
+      "module": "email",
+      "source": "https://www.rfc-editor.org/rfc/rfc9989",
+      "status": "partial",
+      "weight": 3,
+      "category": "dns",
+      "evidence": {
+        "en": "p=none",
+        "ru": "p=none"
+      },
+      "expected": {
+        "en": "p=reject / quarantine",
+        "ru": "p=reject / quarantine"
+      },
+      "description": {
+        "en": "Local _dmarc policy",
+        "ru": "Локальная политика _dmarc"
+      }
+    },
+    {
+      "id": "dkim",
+      "ms": 0.004,
+      "risk": "informational",
+      "title": {
+        "en": "DKIM",
+        "ru": "DKIM"
+      },
+      "value": {
+        "en": "Not applicable",
+        "ru": "Неприменимо"
+      },
+      "advice": {
+        "en": "Confirm the active selector with your provider.",
+        "ru": "Уточните активный селектор у почтового оператора."
+      },
+      "impact": {
+        "en": "Recipients may lack a signature verification key.",
+        "ru": "Получателю может не хватить ключа для проверки подписи."
+      },
+      "module": "email",
+      "source": "https://www.rfc-editor.org/rfc/rfc6376",
+      "status": "na",
+      "weight": 1,
+      "category": "dns",
+      "evidence": {
+        "en": "Not applicable",
+        "ru": "Неприменимо"
+      },
+      "expected": {
+        "en": "p=…",
+        "ru": "p=…"
+      },
+      "description": {
+        "en": "Public key for the supplied selector",
+        "ru": "Публичный ключ заданного селектора"
+      }
+    },
+    {
+      "id": "mixed",
+      "ms": 0.016,
+      "risk": "informational",
+      "title": {
+        "en": "Mixed content",
+        "ru": "Смешанное содержимое"
+      },
+      "value": {
+        "en": "0 of 0 affected",
+        "ru": "Затронуто 0 из 0"
+      },
+      "advice": {
+        "en": "Use HTTPS for dependencies.",
+        "ru": "Используйте HTTPS для зависимостей."
+      },
+      "impact": {
+        "en": "Browsers may block or upgrade resources.",
+        "ru": "Браузер может блокировать загрузку или обновлять адрес."
+      },
+      "module": "content",
+      "source": "https://developer.mozilla.org/en-US/docs/Web/Security/Defenses/Mixed_content",
+      "status": "passed",
+      "weight": 4,
+      "category": "content",
+      "evidence": {
+        "en": "0 of 0 affected",
+        "ru": "Затронуто 0 из 0"
+      },
+      "expected": {
+        "en": "HTTPS",
+        "ru": "HTTPS"
+      },
+      "description": {
+        "en": "HTTP resource URLs in HTML",
+        "ru": "HTTP-адреса ресурсов в HTML"
+      }
+    },
+    {
+      "id": "forms",
+      "ms": 0.007,
+      "risk": "informational",
+      "title": {
+        "en": "Form destinations",
+        "ru": "Адреса отправки форм"
+      },
+      "value": {
+        "en": "0 of 1 affected",
+        "ru": "Затронуто 0 из 1"
+      },
+      "advice": {
+        "en": "Use secure form actions.",
+        "ru": "Используйте только защищённые адреса форм."
+      },
+      "impact": {
+        "en": "Data may be transmitted in plaintext.",
+        "ru": "Данные могут передаваться по открытому соединению."
+      },
+      "module": "content",
+      "source": "https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/form",
+      "status": "passed",
+      "weight": 4,
+      "category": "content",
+      "evidence": {
+        "en": "0 of 1 affected",
+        "ru": "Затронуто 0 из 1"
+      },
+      "expected": {
+        "en": "HTTPS",
+        "ru": "HTTPS"
+      },
+      "description": {
+        "en": "action / formaction",
+        "ru": "action / formaction"
+      }
+    },
+    {
+      "id": "scripts",
+      "ms": 0.004,
+      "risk": "informational",
+      "title": {
+        "en": "External scripts",
+        "ru": "Внешние скрипты"
+      },
+      "value": {
+        "en": "0",
+        "ru": "0"
+      },
+      "advice": {
+        "en": "Review dependency owners.",
+        "ru": "Проверьте владельцев зависимостей."
+      },
+      "impact": {
+        "en": "Third-party code can access the page context.",
+        "ru": "Чужой код получает доступ к контексту страницы."
+      },
+      "module": "content",
+      "source": "https://developer.mozilla.org/en-US/docs/Web/Security/Defenses/Subresource_Integrity",
+      "status": "na",
+      "weight": 0,
+      "category": "content",
+      "evidence": {
+        "en": "0",
+        "ru": "0"
+      },
+      "expected": {
+        "en": "Inventory",
+        "ru": "Инвентаризация"
+      },
+      "description": {
+        "en": "script[src]",
+        "ru": "script[src]"
+      }
+    },
+    {
+      "id": "integrity",
+      "ms": 0.004,
+      "risk": "informational",
+      "title": {
+        "en": "Subresource Integrity",
+        "ru": "Subresource Integrity"
+      },
+      "value": {
+        "en": "0 of 0 affected",
+        "ru": "Затронуто 0 из 0"
+      },
+      "advice": {
+        "en": "Verify the hash and CORS support for static files.",
+        "ru": "Для статичных файлов проверьте хеш и поддержку CORS."
+      },
+      "impact": {
+        "en": "Asset changes may go unnoticed.",
+        "ru": "Изменение файла может остаться незамеченным."
+      },
+      "module": "content",
+      "source": "https://developer.mozilla.org/en-US/docs/Web/Security/Defenses/Subresource_Integrity",
+      "status": "na",
+      "weight": 2,
+      "category": "content",
+      "evidence": {
+        "en": "0 of 0 affected",
+        "ru": "Затронуто 0 из 0"
+      },
+      "expected": {
+        "en": "sha256 / sha384 / sha512",
+        "ru": "sha256 / sha384 / sha512"
+      },
+      "description": {
+        "en": "Integrity syntax on versioned external assets",
+        "ru": "Формат integrity для внешних версионных файлов"
+      }
+    },
+    {
+      "id": "password",
+      "ms": 0.041,
+      "risk": "informational",
+      "title": {
+        "en": "Password inputs",
+        "ru": "Поля пароля"
+      },
+      "value": {
+        "en": "1",
+        "ru": "1"
+      },
+      "advice": {
+        "en": "Review form handling separately.",
+        "ru": "Проверяйте обработку формы отдельно."
+      },
+      "impact": {
+        "en": "Forms can handle personal data.",
+        "ru": "Форма может обрабатывать личные данные."
+      },
+      "module": "content",
+      "source": "https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/form",
+      "status": "na",
+      "weight": 0,
+      "category": "content",
+      "evidence": {
+        "en": "1",
+        "ru": "1"
+      },
+      "expected": {
+        "en": "Inventory only",
+        "ru": "Только учёт количества"
+      },
+      "description": {
+        "en": "input[type=\"password\"]",
+        "ru": "input[type=\"password\"]"
+      }
+    },
+    {
+      "id": "server",
+      "ms": 0.016,
+      "risk": "low",
+      "title": {
+        "en": "Server",
+        "ru": "Server"
+      },
+      "value": {
+        "en": "Version disclosed",
+        "ru": "Указана версия"
+      },
+      "advice": {
+        "en": "Minimize software details in headers.",
+        "ru": "Сократите сведения о ПО в заголовках."
+      },
+      "impact": {
+        "en": "Extra details may expose implementation choices.",
+        "ru": "Лишние сведения раскрывают детали реализации."
+      },
+      "module": "headers",
+      "source": "https://cheatsheetseries.owasp.org/cheatsheets/HTTP_Headers_Cheat_Sheet.html",
+      "status": "partial",
+      "weight": 3,
+      "category": "general",
+      "evidence": {
+        "en": "Version disclosed",
+        "ru": "Указана версия"
+      },
+      "expected": {
+        "en": "No software versions",
+        "ru": "Без версии ПО"
+      },
+      "description": {
+        "en": "Parsing Server",
+        "ru": "Разбор заголовка Server"
+      }
+    },
+    {
+      "id": "powered",
+      "ms": 0.002,
+      "risk": "informational",
+      "title": {
+        "en": "X-Powered-By",
+        "ru": "X-Powered-By"
+      },
+      "value": {
+        "en": "Not observed",
+        "ru": "Не обнаружено"
+      },
+      "advice": {
+        "en": "Minimize software details in headers.",
+        "ru": "Сократите сведения о ПО в заголовках."
+      },
+      "impact": {
+        "en": "Extra details may expose implementation choices.",
+        "ru": "Лишние сведения раскрывают детали реализации."
+      },
+      "module": "headers",
+      "source": "https://cheatsheetseries.owasp.org/cheatsheets/HTTP_Headers_Cheat_Sheet.html",
+      "status": "passed",
+      "weight": 3,
+      "category": "general",
+      "evidence": {
+        "en": "Not observed",
+        "ru": "Не обнаружено"
+      },
+      "expected": {
+        "en": "No software versions",
+        "ru": "Без версии ПО"
+      },
+      "description": {
+        "en": "Parsing X-Powered-By",
+        "ru": "Разбор заголовка X-Powered-By"
+      }
+    },
+    {
+      "id": "metadata",
+      "ms": 0.029,
+      "risk": "informational",
+      "title": {
+        "en": "Metadata",
+        "ru": "Метаданные"
+      },
+      "value": {
+        "en": "0 tags for review",
+        "ru": "Подозрительных меток 0"
+      },
+      "advice": {
+        "en": "Review generator and build tags.",
+        "ru": "Проверьте необходимость меток сборки и генератора."
+      },
+      "impact": {
+        "en": "Metadata can reveal versions or internal fields.",
+        "ru": "Метаданные могут раскрывать версию или служебные поля."
+      },
+      "module": "content",
+      "source": "https://cheatsheetseries.owasp.org/cheatsheets/HTTP_Headers_Cheat_Sheet.html",
+      "status": "passed",
+      "weight": 4,
+      "category": "general",
+      "evidence": {
+        "en": "0 tags for review",
+        "ru": "Подозрительных меток 0"
+      },
+      "expected": {
+        "en": "No internal metadata",
+        "ru": "Без служебных данных"
+      },
+      "description": {
+        "en": "meta[name]",
+        "ru": "meta[name]"
+      }
+    },
+    {
+      "id": "tech",
+      "ms": 0.01,
+      "risk": "informational",
+      "title": {
+        "en": "Technology signals",
+        "ru": "Признаки технологий"
+      },
+      "value": {
+        "en": "nginx",
+        "ru": "nginx"
+      },
+      "advice": {
+        "en": "Confirm against server settings.",
+        "ru": "Сверьте с конфигурацией сервера."
+      },
+      "impact": {
+        "en": "Public signals may be inaccurate.",
+        "ru": "Публичные признаки могут быть неточны."
+      },
+      "module": "technologies",
+      "source": "https://cheatsheetseries.owasp.org/cheatsheets/HTTP_Headers_Cheat_Sheet.html",
+      "status": "na",
+      "weight": 0,
+      "category": "general",
+      "evidence": {
+        "en": "nginx",
+        "ru": "nginx"
+      },
+      "expected": {
+        "en": "No score impact",
+        "ru": "Без влияния на балл"
+      },
+      "description": {
+        "en": "HTTP / HTML / DNS",
+        "ru": "HTTP / HTML / DNS"
+      }
+    }
+  ]
+}
