@@ -1,64 +1,100 @@
 <div align="center">
-  <img src="app/icon.svg" width="92" height="92" alt="WEBGUARD logo" />
-  <h1>WEBGUARD</h1>
-  <p><strong>Безопасность веб-ресурсов. Измеримо, наглядно, воспроизводимо.</strong></p>
-  <p>Автоматизированный анализ конфигурации сайтов и проверка подозрительных ссылок.</p>
-  <p>
-    <a href="https://webguard.daxynpao.com/"><img src="https://img.shields.io/badge/WEBGUARD-Открыть_сайт-8b7cf6?style=for-the-badge&logo=vercel&logoColor=white" alt="Открыть сайт"></a>
-    <a href="https://webguard.daxynpao.com/scan"><img src="https://img.shields.io/badge/Начать_анализ-202027?style=for-the-badge" alt="Начать анализ"></a>
-    <a href="https://webguard.daxynpao.com/report/demo"><img src="https://img.shields.io/badge/Демо_отчёт-202027?style=for-the-badge" alt="Демоотчёт"></a>
-  </p>
-  <p>
-    <img src="https://img.shields.io/badge/Version-1.0.0-8b7cf6?style=flat-square" alt="Version 1.0.0">
-    <img src="https://img.shields.io/badge/Next.js-16-000000?style=flat-square&logo=nextdotjs" alt="Next.js 16">
-    <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript">
-    <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL">
-    <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-8b7cf6?style=flat-square" alt="MIT"></a>
-  </p>
-  <img src="docs/assets/webguard-banner.webp" width="100%" alt="WEBGUARD">
+
+<a href="https://webguard.daxynpao.com/"><img src="docs/assets/webguard-banner.webp" width="100%" alt="WEBGUARD"></a>
+
+<h1>WEBGUARD</h1>
+
+<strong>Автоматизированный анализ безопасности веб-ресурсов</strong>
+
+<p>Проверяйте конфигурацию сайтов, оценивайте риски и получайте понятные рекомендации.<br>Для владельцев веб-ресурсов и посетителей.</p>
+
+<a href="https://webguard.daxynpao.com/"><img src="https://img.shields.io/badge/САЙТ-WEBGUARD-b9a2ff?style=for-the-badge&logo=vercel&logoColor=white&labelColor=19191f" alt="Сайт"></a>
+<a href="https://github.com/whydoyouseegit/WEBGUARD/releases"><img src="https://img.shields.io/badge/РЕЛИЗЫ-GitHub-b9a2ff?style=for-the-badge&logo=github&logoColor=white&labelColor=19191f" alt="Релизы"></a>
+<a href="docs/README.md"><img src="https://img.shields.io/badge/ДОКУМЕНТАЦИЯ-Docs-b9a2ff?style=for-the-badge&logo=readthedocs&logoColor=white&labelColor=19191f" alt="Документация"></a>
+
+<p>
+  <a href="docs/releases/v1.0.0.md"><img src="https://img.shields.io/badge/version-1.0.0-b9a2ff?style=flat-square&labelColor=19191f" alt="Version 1.0.0"></a>
+  <img src="https://img.shields.io/badge/Next.js-16-19191f?style=flat-square&logo=nextdotjs" alt="Next.js 16">
+  <img src="https://img.shields.io/badge/TypeScript-19191f?style=flat-square&logo=typescript" alt="TypeScript">
+  <img src="https://img.shields.io/badge/PostgreSQL-19191f?style=flat-square&logo=postgresql" alt="PostgreSQL">
+  <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-b9a2ff?style=flat-square&labelColor=19191f" alt="MIT"></a>
+</p>
+
+[Начать анализ](https://webguard.daxynpao.com/scan) · [Проверить ссылку](https://webguard.daxynpao.com/scan?mode=visitor) · [Демоотчёт](https://webguard.daxynpao.com/report/demo)
+
 </div>
 
 ---
 
-## О проекте
+## 01 / О проекте
 
-**WEBGUARD** — программный комплекс для анализа публичной конфигурации веб-ресурсов. Он помогает владельцам сайтов выявлять недостатки настроек, понимать причины замечаний и отслеживать изменения уровня защиты. Для посетителей предусмотрена отдельная проверка ссылок без перехода на проверяемый сайт.
+**WEBGUARD** — программный комплекс для неразрушающего анализа публичной конфигурации веб-ресурсов. Он объединяет автоматические проверки, авторскую модель оценки, рекомендации и историю результатов в едином интерфейсе.
 
 Проект разработан как научная работа для XX Всероссийского конкурса информационных технологий и информационной безопасности «Интеллектуальная Россия».
 
-| Возможность | Описание |
+<table>
+<tr>
+<td width="50%" valign="top">
+
+**ДЛЯ ВЛАДЕЛЬЦЕВ**
+
+Анализ настроек собственного веб-ресурса: TLS, HTTP, cookies, DNS, почтовые политики, HTML и признаки технологий. Отчёт показывает результаты правил и рекомендации.
+
+[Начать анализ →](https://webguard.daxynpao.com/scan)
+
+</td>
+<td width="50%" valign="top">
+
+**ДЛЯ ПОСЕТИТЕЛЕЙ**
+
+Проверка адреса подозрительной ссылки в браузере без посещения проверяемого сайта. Сравнение с ожидаемым доменом и индексом предупреждений.
+
+[Проверить ссылку →](https://webguard.daxynpao.com/scan?mode=visitor)
+
+</td>
+</tr>
+</table>
+
+## 02 / Возможности
+
+| Модуль | Что анализируется |
 | :--- | :--- |
-| Анализ конфигурации | TLS, HTTP-заголовки, cookies, DNS, почтовые политики, HTML и признаки технологий |
-| Оценка | Авторская модель рейтинга, результаты правил и рекомендации по исправлению |
-| Сравнение | История проверок и сравнение результатов одного домена |
-| Экспорт | PDF, JSON и CSV из приватного отчёта |
-| Проверка ссылки | Анализ адреса в браузере, сравнение с ожидаемым доменом и проверка по индексу предупреждений |
-| Интерфейс | Адаптивный дизайн, русский и английский языки |
+| **SSL / TLS** | Сертификат, имя домена, сроки действия и доверие |
+| **HTTP Security** | Защитные HTTP-заголовки и политики браузера |
+| **Cookie Security** | Атрибуты cookies без записи их значений |
+| **DNS Security** | DNS-записи и признаки валидации DNSSEC |
+| **Email Security** | SPF, DMARC и наличие DKIM при заданном селекторе |
+| **HTML Security** | Отдельные признаки конфигурации HTML и подключений |
+| **Technologies** | Доступные признаки используемых технологий |
 
-## Интерфейс
+Помимо анализа: рейтинг и рекомендации, приватная история, сравнение проверок одного домена, экспорт PDF / JSON / CSV, интерфейс RU / EN и адаптивная вёрстка.
 
-Актуальный снимок действующего сайта, сделанный в Chromium с разрешением 1920×1080 и сохранённый в WebP.
+## 03 / Интерфейс
 
-### Анализ сайта
+<a href="https://webguard.daxynpao.com/scan"><img src="docs/screenshots/live/02-scan.webp" width="100%" alt="Настройка анализа WEBGUARD"></a>
 
-<a href="https://webguard.daxynpao.com/scan"><img src="docs/screenshots/live/02-scan.webp" width="100%" alt="Актуальная страница анализа WEBGUARD"></a>
+<sub>Настройка анализа. Снимок получен в Chromium, сохранены в WebP.</sub>
 
-### Остальные разделы
+[Демоотчёт](https://webguard.daxynpao.com/report/demo) · [История](https://webguard.daxynpao.com/history) · [Сравнение](https://webguard.daxynpao.com/compare) · [База знаний](https://webguard.daxynpao.com/knowledge) · [Методология](https://webguard.daxynpao.com/methodology)
 
-| Раздел | Ссылка |
+## 04 / Релиз
+
+### WEBGUARD 1.0.0
+
+Первая версия проекта с двумя режимами проверки, системой оценки, отчётами, лабораторным стендом и научной документацией.
+
+| Материалы | Ссылка |
 | :--- | :--- |
-| Отчёт и рекомендации | [Открыть демоотчёт](https://webguard.daxynpao.com/report/demo) |
-| Проверка ссылки | [Режим посетителя](https://webguard.daxynpao.com/scan?mode=visitor) |
-| История | [Открыть историю](https://webguard.daxynpao.com/history) |
-| Сравнение | [Открыть сравнение](https://webguard.daxynpao.com/compare) |
-| База знаний | [Открыть](https://webguard.daxynpao.com/knowledge) |
-| Методология | [Открыть](https://webguard.daxynpao.com/methodology) |
+| Примечания к версии | [Release notes 1.0.0](docs/releases/v1.0.0.md) |
+| Исходный код версии | [Скачать ZIP](https://github.com/whydoyouseegit/WEBGUARD/archive/204a426a19b597f18fe9c21b1dd0671179a48727.zip) |
+| Публикации GitHub | [Releases](https://github.com/whydoyouseegit/WEBGUARD/releases) |
+| Онлайн-версия | [webguard.daxynpao.com](https://webguard.daxynpao.com/) |
 
-## Попробовать WEBGUARD
+> Версия 1.0.0 указана в package.json. Отдельная публикация GitHub Release пока отсутствует. ZIP содержит исходный код, а не готовый установщик.
 
-### Режим владельца
+## 05 / Быстрый старт
 
-Откройте [страницу анализа](https://webguard.daxynpao.com/scan) и выберите один из публичных тестовых сайтов:
+**Онлайн.** Откройте [страницу анализа](https://webguard.daxynpao.com/scan). Для демонстрации доступны три предварительно разрешённых сайта:
 
 | Профиль | Адрес |
 | :--- | :--- |
@@ -66,41 +102,9 @@
 | LOW | [wbtestlow.daxynpao.com](https://wbtestlow.daxynpao.com/) |
 | HIGH | [wbtesthigh.daxynpao.com](https://wbtesthigh.daxynpao.com/) |
 
-Для этих трёх адресов предварительно разрешена стандартная проверка главной страницы. Для других сайтов требуется подтверждение владения через DNS TXT или HTTPS-файл. Разрешённые адреса задаются в [config/public-sites.ts](config/public-sites.ts).
+Для других адресов в режиме владельца требуется подтверждение через DNS TXT или HTTPS-файл. Проверяется главная страница; разрешённые адреса задаются в [config/public-sites.ts](config/public-sites.ts).
 
-### Режим посетителя
-
-Выберите [«Я посетитель»](https://webguard.daxynpao.com/scan?mode=visitor), вставьте ссылку и при необходимости укажите ожидаемый официальный домен. Проверка выполняется в браузере без посещения проверяемого сайта; результат можно сохранить в JSON или распечатать.
-
-### Демонстрация и лабораторный стенд
-
-1. Откройте [готовый демоотчёт](https://webguard.daxynpao.com/report/demo) и изучите оценку, HTTP-заголовки и рекомендации.
-2. В локально запущенном приложении выполните проверки лабораторных профилей минимальной и расширенной защиты.
-3. Перейдите к истории и сравнению, чтобы оценить изменения. Экспортируйте приватный отчёт в PDF, JSON или CSV.
-
-Стенд запускает временные сайты локально. Его запуски исключаются из публичной статистики. [Пример PDF](docs/samples/webguard-ru.pdf) · [Пример JSON](docs/samples/webguard.json) · [Пример CSV](docs/samples/webguard.csv).
-
-## Архитектура
-
-```mermaid
-flowchart LR
-    UI["Next.js · RU / EN"] --> API["HTTP API · Zod"]
-    UI --> Visitor["Проверка ссылки в браузере"]
-    Visitor --> Feed["Индекс предупреждений CERT Polska"]
-    API --> Auth["Сессия и проверка прав"]
-    Auth --> DB[("PostgreSQL / Neon")]
-    DB --> Worker["Обработчик задач"]
-    Worker --> Scan["7 модулей анализа"]
-    Scan --> Score["Правила и оценка"]
-    Score --> DB
-    DB --> Report["Отчёт · PDF / JSON / CSV"]
-```
-
-**Технологии:** Next.js App Router, React, TypeScript, PostgreSQL, Drizzle ORM, Zod, Cheerio, Recharts, Motion, React PDF, Vitest и Playwright. Облачное развёртывание — Vercel и Neon.
-
-## Локальный запуск
-
-Для Windows x64 установите **Node.js 24**, npm и Git. Выполните в PowerShell:
+**Локально.** Для Windows x64 установите Node.js 24, npm и Git. В PowerShell:
 
 ```powershell
 git clone https://github.com/whydoyouseegit/WEBGUARD.git
@@ -112,24 +116,38 @@ npm run build
 npm run start
 ```
 
-Откройте [127.0.0.1:3000](http://127.0.0.1:3000/). Для следующих запусков сохраните `.env.local` и `.work/data`; если БД остановлена, повторите запуск `scripts/local-db.ps1`. Для разработки вместо production-сервера используйте `npm run dev`.
+Откройте [127.0.0.1:3000](http://127.0.0.1:3000/). Сохраните `.env.local` и `.work/data` для последующих запусков. При остановленной базе повторите запуск `scripts/local-db.ps1`. Для разработки вместо production-сервера используйте `npm run dev`.
 
-На Linux/macOS или при собственной базе настройте `.env.local` по [шаблону](.env.example), укажите подключение к PostgreSQL и пропустите Windows-скрипт. Подробнее — [руководство по развёртыванию](docs/deployment.md).
+На Linux/macOS или с собственной БД настройте PostgreSQL в `.env.local` по [шаблону](.env.example) и пропустите Windows-скрипт. Подробнее — [развёртывание](docs/deployment.md).
 
-## Тестирование
+## 06 / Архитектура
 
-| Команда | Назначение |
+```mermaid
+flowchart LR
+    UI["Next.js · RU / EN"] --> API["HTTP API · Zod"]
+    UI --> Visitor["Проверка ссылки"]
+    Visitor --> Feed["CERT Polska"]
+    API --> Auth["Сессия и права"]
+    Auth --> DB[("PostgreSQL / Neon")]
+    DB --> Worker["Обработчик задач"]
+    Worker --> Scan["7 модулей"]
+    Scan --> Score["Правила и оценка"]
+    Score --> DB
+    DB --> Report["PDF / JSON / CSV"]
+```
+
+| Слой | Технологии |
 | :--- | :--- |
-| `npm run typecheck` | Проверка TypeScript |
-| `npm test` | Модульные тесты и локальные HTTP(S)-соединения |
-| `npm run test:db` | Тестирование отдельной локальной БД |
-| `npm run e2e` | Браузерные тесты Playwright |
-| `npm run experiment` | Воспроизведение лабораторной серии и обновление результатов |
-| `node scripts/screenshots.mjs` | Создание снимков запущенного локального приложения |
+| Интерфейс | Next.js App Router, React, TypeScript, Motion, Recharts |
+| Сервер и анализ | Node.js, Zod, Cheerio |
+| Хранилище | PostgreSQL, Drizzle ORM, Neon |
+| Экспорт | React PDF, JSON, CSV |
+| Проверка качества | Vitest, Playwright |
+| Развёртывание | Vercel |
 
-Для E2E и снимков нужен Chromium (`npx playwright install chromium`) или установленный Chrome с `WG_CHROME=chrome`. Не запускайте два сервера на одном порту.
+## 07 / Документация
 
-## Документация
+Полное оглавление: **[WEBGUARD Documentation](docs/README.md)**.
 
 | Раздел | Материалы |
 | :--- | :--- |
@@ -137,25 +155,53 @@ npm run start
 | Исследование | [Методология](docs/methodology.md) · [Эксперименты](docs/experiments.md) · [Источники](docs/sources.md) |
 | Безопасность | [Защита комплекса](docs/security.md) · [Ограничения](docs/limitations.md) |
 | Разработка | [Модель данных](docs/database.md) · [Развёртывание](docs/deployment.md) · [Тестирование](docs/testing.md) |
-| Демонстрация | [Тестовые сайты](test-sites/README.md) · [Архив снимков](docs/screenshots/) · [Экспорт](docs/samples/) |
+| Демонстрация | [Тестовые сайты](test-sites/README.md) · [Примеры экспорта](docs/samples/) |
 
-## Ограничения
+Готовые примеры: [PDF](docs/samples/webguard-ru.pdf) · [JSON](docs/samples/webguard.json) · [CSV](docs/samples/webguard.csv).
 
-WEBGUARD анализирует конфигурацию, а не гарантирует безопасность ресурса. Проверка не является пентестом: отсутствует обход страниц, вход в аккаунты и исполнение JavaScript проверяемого сайта. Рейтинг основан на авторской системе правил и доступных наблюдениях; даже максимальная оценка не исключает уязвимости. Гостевой режим также не гарантирует безопасность ссылки.
+## 08 / Тестирование
+
+<details>
+<summary><strong>Команды разработки и воспроизведения экспериментов</strong></summary>
+
+| Команда | Назначение |
+| :--- | :--- |
+| `npm run typecheck` | Проверка TypeScript |
+| `npm test` | Модульные тесты и локальные HTTP(S)-соединения |
+| `npm run test:db` | Тестирование отдельной локальной БД |
+| `npm run e2e` | Браузерные тесты |
+| `npm run experiment` | Воспроизведение лабораторной серии |
+| `node scripts/screenshots.mjs` | Снимки локального приложения |
+
+Для E2E нужен Chromium (`npx playwright install chromium`) или Chrome с `WG_CHROME=chrome`. Не запускайте два сервера на одном порту.
+
+Лабораторный стенд запускает временные сайты локально; его запуски исключаются из публичной статистики. Подробнее: [эксперименты](docs/experiments.md).
+
+</details>
+
+## 09 / Безопасность и ограничения
+
+WEBGUARD не является пентестом и не гарантирует безопасность ресурса. Проверка не выполняет обход страниц, вход в аккаунты или JavaScript проверяемого сайта. Рейтинг основан на авторской системе правил и доступных наблюдениях; даже максимальная оценка не исключает уязвимости. Гостевой режим также не гарантирует безопасность ссылки.
 
 При самостоятельном размещении настройте список разрешённых доменов. Не публикуйте `.env.local`, содержимое `.work` и ключи доступа.
 
-## Авторство
+[Методология](docs/methodology.md) · [Ограничения](docs/limitations.md) · [Защита комплекса](docs/security.md)
 
-**Автор:** Коростелев Георгий Андреевич — Прикладная информатика, 26-ПИ-01.  
-**Научный руководитель:** Капустин Сергей Алимович, кандидат технических наук, доцент.
+## 10 / Авторство
+
+**Коростелев Георгий Андреевич** — автор проекта, Прикладная информатика, 26-ПИ-01.  
+**Капустин Сергей Алимович** — научный руководитель, кандидат технических наук, доцент.
 
 [GitHub автора](https://github.com/whydoyouseegit)
 
 ## Лицензия
 
-Код распространяется под [MIT](LICENSE). Шрифты имеют собственные лицензии: [Noto Sans](fonts/LICENSE), [Unbounded](test-sites/wbtesthigh/public/font-license.txt). Лицензия кода не распространяется на фотографии, иллюстрации и логотипы.
+Исходный код распространяется под [MIT](LICENSE). Шрифты имеют собственные лицензии: [Noto Sans](fonts/LICENSE), [Unbounded](test-sites/wbtesthigh/public/font-license.txt). Лицензия кода не распространяется на фотографии, иллюстрации и логотипы.
 
 ---
 
-<p align="center"><strong>WEBGUARD</strong> · <a href="https://webguard.daxynpao.com/">webguard.daxynpao.com</a></p>
+<div align="center">
+  <img src="app/icon.svg" width="42" height="42" alt="WEBGUARD">
+  <p><strong>WEBGUARD</strong></p>
+  <p><a href="https://webguard.daxynpao.com/">Website</a> · <a href="https://github.com/whydoyouseegit/WEBGUARD/releases">Releases</a> · <a href="docs/README.md">Documentation</a></p>
+</div>
