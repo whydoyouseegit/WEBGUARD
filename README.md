@@ -15,7 +15,7 @@
     <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL">
     <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-8b7cf6?style=flat-square" alt="MIT"></a>
   </p>
-  <img src="docs/screenshots/live/01-home.webp" width="100%" alt="Главная страница WEBGUARD">
+  <img src="docs/assets/webguard-banner.webp" width="100%" alt="WEBGUARD">
 </div>
 
 ---
@@ -37,7 +37,7 @@
 
 ## Интерфейс
 
-Актуальные снимки действующего сайта, сделанные в Chromium с разрешением 1920×1080 и сохранённые в WebP. Главная страница показана выше.
+Актуальный снимок действующего сайта, сделанный в Chromium с разрешением 1920×1080 и сохранённый в WebP.
 
 ### Анализ сайта
 
