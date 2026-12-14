@@ -20,7 +20,7 @@ test("homepage, language, knowledge, validation, challenge and report filter", a
   await page.getByPlaceholder("example.com").fill("127.0.0.1")
   await page.getByRole("button", { name: "Check security" }).click()
   await page.getByRole("button", { name: "DNS TXT" }).click()
-  await expect(page.getByRole("alert")).toBeVisible()
+  await expect(page.getByRole("main").getByRole("alert")).toContainText("Check the input")
   await page.getByRole("button", { name: "Change", exact: true }).click()
   await page.getByPlaceholder("example.com").fill("example.org")
   await page.getByRole("button", { name: "Check security" }).click()

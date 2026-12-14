@@ -15,6 +15,14 @@ test("SUPER LOW opens an offline example with filters in both languages", async 
   await expect(page.locator(".simulation-label")).toContainText("Учебная симуляция")
   await expect(page.locator(".score-ring b")).toHaveText("14")
   await expect(page.locator(".score-ring span")).toHaveText("F")
+  await expect(page.locator(".dashgrid .recharts-label-list text")).toHaveText([
+    "8",
+    "16",
+    "0",
+    "13",
+    "10",
+    "50",
+  ])
   await expect(page.getByRole("button", { name: "Экспорт" })).toHaveCount(0)
   await page.getByRole("button", { name: "Все рекомендации" }).click()
   await expect(page.locator("section .check")).toHaveCount(34)

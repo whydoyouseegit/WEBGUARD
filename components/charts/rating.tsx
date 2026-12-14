@@ -7,6 +7,7 @@ import { labels } from "@/locales/labels"
 import {
   BarChart,
   Bar,
+  Rectangle,
   Tooltip,
   ResponsiveContainer,
   XAxis,
@@ -68,11 +69,12 @@ export function Bars({ rating, before }: { rating: Rating; before?: Rating }) {
           <Tooltip cursor={{ fill: "#ffffff06", stroke: "none" }} contentStyle={tooltip} />
           {before && <Legend />}
           {before && <Bar dataKey="old" name={t("До", "Before")} fill="#86819b" barSize={9} radius={4} />}
+          {/* An explicit shape keeps zero-width bars in the label list without inflating their values. */}
           <Bar
             dataKey="current"
             name={before ? t("После", "After") : t("Балл", "Score")}
             fill="#bdadff"
-            radius={4}
+            shape={<Rectangle radius={4} />}
             barSize={11}
             label={{ position: "right", fontSize: 11, fill: "#ebe9ff" }}
           />
