@@ -2,7 +2,9 @@ import { test, expect } from "@playwright/test"
 test("homepage, language, knowledge, validation, challenge and report filter", async ({ page }) => {
   await page.goto("/")
   await page.getByRole("button", { name: "Switch to English" }).click()
-  await expect(page.locator("h1")).toContainText("Security")
+  const heading = page.getByRole("heading", { level: 1 })
+  await expect(heading).toHaveCount(1)
+  await expect(heading).toContainText("Security")
   await page.reload()
   await expect(page.locator("html")).toHaveAttribute("lang", "en")
   await page.goto("/knowledge")

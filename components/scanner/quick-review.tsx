@@ -6,6 +6,7 @@ import { publicSites, type PublicSite } from "@/config/public-sites"
 import type { Code } from "@/locales/errors"
 import { api, codeOf, ErrorText } from "../ui/api"
 import { useLang } from "../ui/lang"
+import { SuperLowLink } from "./super-low-link"
 
 export function useQuickReview() {
   const router = useRouter()
@@ -58,6 +59,7 @@ export function QuickReview({
           </button>
         ))}
       </div>
+      <SuperLowLink />
       <ErrorText code={review.error} />
     </div>
   )

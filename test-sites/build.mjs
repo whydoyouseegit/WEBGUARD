@@ -1,6 +1,8 @@
-import { copyFileSync, mkdirSync, writeFileSync } from "node:fs"
+import { copyFileSync, mkdirSync, readFileSync, writeFileSync } from "node:fs"
 import { fileURLToPath } from "node:url"
 import { join } from "node:path"
+import { require as loadTS } from "tsx/cjs/api"
+import { renderLow } from "./low-audit.mjs"
 
 const root = fileURLToPath(new URL(".", import.meta.url))
 const font = join(root, "../node_modules/@fontsource-variable/unbounded")
@@ -64,7 +66,8 @@ for (const profile of ["low", "high"]) {
   copyFileSync(join(root, high ? "style.css" : "low.css"), join(out, "style.css"))
   write("shield.svg", contour(high, color))
   if (!high) {
-    copyFileSync(join(root, "low.html"), join(out, "index.html"))
+    const { superLowReport } = loadTS("../lib/scanner/super-low.ts", import.meta.url)
+    write("index.html", renderLow(readFileSync(join(root, "low.html"), "utf8"), superLowReport()))
     continue
   }
   const tag = (name, cls, body) => `<${name} class="${cls}">${body}</${name}>`

@@ -1,16 +1,18 @@
 "use client"
 import { useState } from "react"
 import Link from "next/link"
-import { Printer, ChevronDown, Download, RefreshCw, GitCompareArrows } from "lucide-react"
+import { Printer, ChevronDown, Download, RefreshCw, GitCompareArrows, FlaskConical } from "lucide-react"
 import type { Report } from "@/lib/scoring/model"
+import { matchPublicSite } from "@/config/public-sites"
 import { modules, policy } from "@/config/scoring"
 import { fmtDate, fmtTime } from "@/locales/lang"
 import { labels, profiles, disclaimer } from "@/locales/labels"
 import { useLang } from "../ui/lang"
 import { Ring, Bars, Risks } from "../charts/rating"
+import { SuperLowLink } from "../scanner/super-low-link"
 import { Checks } from "./checks"
 
-export function Overview({ report: r }: { report: Report }) {
+export function Overview({ report: r, simulation = false }: { report: Report; simulation?: boolean }) {
   const { l, t } = useLang(),
     a = r.rating
   return (
@@ -42,7 +44,9 @@ export function Overview({ report: r }: { report: Report }) {
         {[
           [t("Полнота", "Coverage"), a.coverage + "% · " + a.known + "/" + a.total],
           [t("Пройдено", "Passed"), r.checks.filter((c) => c.status === "passed").length],
-          [t("Время", "Duration"), fmtTime(r.duration, l)],
+          simulation
+            ? [t("Критических", "Critical"), r.checks.filter((c) => c.risk === "critical").length]
+            : [t("Время", "Duration"), fmtTime(r.duration, l)],
           [t("Методика", "Method"), "v" + a.version],
         ].map(([k, v]) => (
           <div key={k}>
@@ -51,13 +55,18 @@ export function Overview({ report: r }: { report: Report }) {
           </div>
         ))}
       </div>
-      {a.capped && (
+      {a.capped && a.raw !== a.score && (
         <p className="error">
           {t("Балл ограничен из-за критического недостатка.", "Critical finding limits the score.")}
         </p>
       )}
       <p>
-        {disclaimer[l]}{" "}
+        {simulation
+          ? t(
+              "Балл рассчитан по обычным правилам WEBGUARD на учебных данных.",
+              "WEBGUARD applied the standard scoring rules to simulated data.",
+            )
+          : disclaimer[l]}{" "}
         <Link className="accent" href="/methodology">
           {t("Методика расчёта", "Scoring method")}
         </Link>
@@ -65,25 +74,35 @@ export function Overview({ report: r }: { report: Report }) {
     </>
   )
 }
-export function Dashboard({ report: r, demo = false }: { report: Report; demo?: boolean }) {
+export function Dashboard({ report: r, mode }: { report: Report; mode: "live" | "demo" | "super-low" }) {
   const { l, t } = useLang()
+  const simulation = mode === "super-low"
   const tabs = ["overview", ...modules, "recommendations"] as const
   const [tab, set] = useState<(typeof tabs)[number]>("overview"),
     [exp, show] = useState(false)
   const overview = tab === "overview"
   return (
-    <div className="dashboard">
-      <p>
-        {r.profile && (
-          <span className="accent">
-            {t("Демонстрационные данные", "Demo data")} · {profiles[r.profile][l]} ·{" "}
+    <div className={simulation ? "dashboard simulation" : "dashboard"}>
+      {simulation ? (
+        <p className="row simulation-label">
+          <FlaskConical aria-hidden size={19} />
+          <span>
+            {t("Учебная симуляция", "Training simulation")} · <span>{r.domain}</span>
           </span>
-        )}
-        {fmtDate(r.created, l)}
-      </p>
+        </p>
+      ) : (
+        <p>
+          {r.profile && (
+            <span className="accent">
+              {t("Демонстрационные данные", "Demo data")} · {profiles[r.profile][l]} ·{" "}
+            </span>
+          )}
+          {fmtDate(r.created, l)}
+        </p>
+      )}
       <div className="row spread">
-        <h1>{r.domain}</h1>
-        {!demo && (
+        <h1>{simulation ? "SUPER LOW" : r.domain}</h1>
+        {mode === "live" && (
           <div className="row flex-wrap">
             <Link href={"/scan?repeat=" + r.id} className="btn">
               <RefreshCw size={16} />
@@ -110,6 +129,22 @@ export function Dashboard({ report: r, demo = false }: { report: Report; demo?: 
           </div>
         )}
       </div>
+      {simulation && (
+        <p className="simulation-note">
+          {t(
+            "Три ошибки сертификата разобраны на отдельных примерах. Ответы сервера и DNS вымышлены. Запросов к публичному стенду LOW нет.",
+            "The three certificate errors come from separate examples. Server and DNS responses are fictional. This simulation never contacts the public LOW site.",
+          )}
+        </p>
+      )}
+      {mode === "live" && matchPublicSite(r.domain)?.name === "LOW" && (
+        <div className="row flex-wrap">
+          <SuperLowLink />
+          <a className="btn" href={`https://${r.domain}/#markup`} target="_blank" rel="noreferrer">
+            {t("Ошибки разметки LOW", "LOW markup issues")} ↗
+          </a>
+        </div>
+      )}
       {exp && (
         <div className="row justify-end mb-5">
           {["pdf", "csv", "json"].map((ext) => (
@@ -126,7 +161,7 @@ export function Dashboard({ report: r, demo = false }: { report: Report; demo?: 
           </button>
         ))}
       </div>
-      {overview && <Overview report={r} />}
+      {overview && <Overview report={r} simulation={simulation} />}
       {(overview || tab === "ssl") && r.cert && (
         <details className="check" open={!overview}>
           <summary>

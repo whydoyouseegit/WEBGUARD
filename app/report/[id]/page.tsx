@@ -11,7 +11,7 @@ export default function ReportPage({ params }: { params: Promise<{ id: string }>
   const report = demo ? (data as Report) : value
   return (
     <div className="wrap page">
-      {report ? <Dashboard report={report} demo={demo} /> : <Wait {...loading} />}
+      {report ? <Dashboard report={report} mode={demo ? "demo" : "live"} /> : <Wait {...loading} />}
     </div>
   )
 }

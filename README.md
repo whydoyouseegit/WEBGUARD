@@ -95,6 +95,8 @@
 | LOW | [wbtestlow.daxynpao.com](https://wbtestlow.daxynpao.com/) |
 | HIGH | [wbtesthigh.daxynpao.com](https://wbtesthigh.daxynpao.com/) |
 
+В [симуляции SUPER LOW](https://webguard.daxynpao.com/report/super-low) можно разобрать три критические ошибки сертификатов и проблемы с заголовками, cookies и почтой. WEBGUARD применяет обычные правила к учебным данным без обращения к сайту. Для проверки действующего стенда выберите LOW.
+
 Для других адресов в режиме владельца требуется подтверждение через DNS TXT или HTTPS-файл. Проверяется главная страница; разрешённые адреса задаются в [config/public-sites.ts](config/public-sites.ts).
 
 **Локально.** Для Windows x64 установите Node.js 24, npm и Git. В PowerShell:

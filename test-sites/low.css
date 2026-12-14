@@ -106,6 +106,20 @@ button {
 .content {
   background: #ffffd4;
 }
+.broken {
+  margin: 28px auto;
+  padding: 8px;
+  width: 110px;
+  background: #fff;
+  color: #555;
+  border: 2px inset silver;
+  font: 13px/1.4 Arial;
+  transform: rotate(-6deg);
+}
+.broken b {
+  color: #d00;
+  font-size: 30px;
+}
 .caption strong {
   float: right;
   background: yellow;
@@ -117,10 +131,129 @@ button {
   font-size: 18px;
 }
 .headline {
-  color: red;
+  margin: 0;
+  color: #bc0000;
   text-decoration: underline;
   font: bold italic clamp(22px, 4vw, 36px) Georgia;
   text-shadow: 2px 2px #f4a;
+}
+.crash {
+  background: silver;
+  border: 4px outset #ddd;
+  box-shadow:
+    5px 5px #777,
+    7px 7px #eee,
+    10px 10px #353535;
+  padding: 2px 2px 10px;
+  margin: 0 10px 26px 0;
+  font: 15px Arial;
+}
+.crash .title {
+  background: linear-gradient(90deg, #830000, #d40000);
+}
+.crash-body {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 14px;
+}
+.crash-body span {
+  flex: none;
+  background: red;
+  box-shadow: 3px 3px #8a0000;
+  border-radius: 50%;
+  color: white;
+  text-align: center;
+  width: 48px;
+  font: bold 48px/48px Arial;
+}
+.crash-body p {
+  margin: 5px 0 0;
+}
+.failure {
+  margin: 0 10px 12px;
+  padding: 8px;
+  border: 3px inset silver;
+  background: #210000;
+  color: #ffe989;
+  text-align: center;
+  font: bold 15px/1.35 monospace;
+}
+.failure strong {
+  display: block;
+  color: #ff6262;
+  font-size: 28px;
+}
+.failure small {
+  color: white;
+  font: bold 12px/1.35 Arial;
+}
+.report {
+  display: block;
+  width: fit-content;
+  margin: 0 auto;
+  background: #ffff35;
+  color: #00008b;
+  border: 3px outset #fff;
+  outline: 1px solid;
+  padding: 9px 16px;
+  font-weight: bold;
+  text-align: center;
+}
+.report:hover {
+  background: #aaff00;
+}
+.report:active {
+  border-style: inset;
+}
+.journal {
+  margin-bottom: 12px;
+  background: #fff;
+  border: 3px double #b00;
+  font: 15px/1.45 Arial;
+}
+.journal summary {
+  background: #ffe8e5;
+  color: #800000;
+  cursor: pointer;
+  padding: 8px;
+  font-weight: bold;
+}
+.journal summary b {
+  background: #b00;
+  color: white;
+  padding: 2px 5px;
+}
+.journal ol {
+  margin-block: 8px;
+  padding: 0 10px 0 35px;
+}
+.journal li b {
+  color: #b00;
+}
+.journal small {
+  display: block;
+  padding: 8px;
+}
+.archive {
+  margin-top: 12px;
+  border: 2px ridge #ddd;
+  font-size: 16px;
+}
+.archive .caption {
+  margin: 0;
+}
+.archive div {
+  padding: 5px;
+  background: white;
+  border-top: 1px dashed gray;
+}
+.archive time {
+  color: #800080;
+  font-weight: bold;
+}
+.archive b {
+  color: #b00;
 }
 .console {
   background: black;
@@ -173,6 +306,7 @@ button {
   .side .caption,
   .side small,
   .badge,
+  .broken,
   .title b {
     display: none;
   }
@@ -183,6 +317,22 @@ button {
   .paper {
     padding: 10px;
     font-size: 16px;
+  }
+  .crash-body {
+    gap: 9px;
+    padding: 12px 6px;
+  }
+  .crash-body span {
+    font: bold 30px/30px Arial;
+    width: 30px;
+  }
+  .report {
+    font-size: 14px;
+    padding: 9px 6px;
+  }
+  .journal,
+  .archive {
+    font-size: 14px;
   }
   .console {
     font-size: 13px;

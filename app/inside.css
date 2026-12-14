@@ -97,6 +97,27 @@
   margin: 0;
   text-transform: none;
 }
+.dashboard .simulation-label {
+  color: #ffb1ab;
+  gap: 8px;
+  font-weight: 700;
+}
+.simulation-label span {
+  display: inline-block;
+}
+.page .dashboard.simulation h1 {
+  font-size: clamp(28px, 4vw, 40px);
+}
+.simulation .spread {
+  margin-bottom: 12px;
+}
+.simulation-note {
+  max-width: 82ch;
+  color: #cbc9d4;
+}
+.simulation .score-ring {
+  --a: #ff8191;
+}
 .tabs,
 .filters {
   display: flex;
